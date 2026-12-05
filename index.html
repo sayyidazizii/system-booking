@@ -2,17 +2,34 @@
 <html lang="id">
 <head>
   <meta charset="UTF-8" />
+  <meta name="description" content="Prototipe aplikasi booking lapangan padel, futsal dan mini soccer." />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="refresh" content="0; url=./mockup-webview/" />
-  <title>jaga.sport — Sistem Booking Lapangan Olahraga</title>
+  <title>jaga.sport: Sistem Booking Lapangan Olahraga</title>
   <script>
     window.location.replace("./mockup-webview/");
   </script>
   <style>
+    /* Hallmark · shape: app screen · genre: modern-minimal · built: the project · redesign: polish · scope: app · v2.0.0 */
+    :root {
+      --color-paper: #F4F6F9;
+      --color-surface: #FDFEFD;
+      --color-ink: #0B1B33;
+      --color-ink-muted: #5B677A;
+      --color-line: #E4E8EE;
+      --color-accent: #0B7D56;
+      --color-accent-hover: #086445;
+      --color-on-accent: #FBFDFC;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    html,
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      background: #F7F8FA;
-      color: #111827;
+      overflow-x: clip;
+    }
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--color-paper);
+      color: var(--color-ink);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -21,31 +38,45 @@
       padding: 20px;
     }
     .box {
-      background: #fff;
-      border: 1px solid #E5E7EB;
+      background-color: var(--color-surface);
+      border: 1px solid var(--color-line);
       border-radius: 16px;
       padding: 24px;
       max-width: 420px;
       text-align: center;
     }
+    .box p {
+      font-size: 13px;
+      color: var(--color-ink-muted);
+      margin: 0;
+    }
     a.btn {
       display: inline-block;
       margin-top: 12px;
-      background: #D92D43;
-      color: #fff;
+      background-color: var(--color-accent);
+      color: var(--color-on-accent);
       text-decoration: none;
-      padding: 10px 18px;
-      border-radius: 999px;
+      padding: 12px 20px;
+      border-radius: 12px;
       font-weight: 700;
       font-size: 14px;
+      transition: background-color 150ms ease;
+    }
+    a.btn:hover,
+    a.btn:active {
+      background-color: var(--color-accent-hover);
+    }
+    a.btn:focus-visible {
+      outline: 2px solid var(--color-ink);
+      outline-offset: 2px;
     }
   </style>
 </head>
 <body>
   <div class="box">
-    <h1 style="font-size:18px;margin:0 0 8px;">Mengalihkan ke Prototipe Webview...</h1>
-    <p style="font-size:13px;color:#6B7280;margin:0;">Jika halaman tidak berpindah otomatis, klik tombol di bawah.</p>
-    <a class="btn" href="./mockup-webview/">Buka Mockup Webview</a>
+    <h1 style="font-size:18px;margin:0 0 8px;">Mengalihkan ke prototipe webview…</h1>
+    <p>Jika halaman tidak berpindah otomatis, klik tombol di bawah.</p>
+    <a class="btn" href="./mockup-webview/">Buka mockup webview</a>
   </div>
 </body>
 </html>

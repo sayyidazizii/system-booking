@@ -3,3 +3,6 @@ Thumbs.db
 desktop.ini
 *.tmp
 ~$*.docx
+
+# Local Claude Code skills (install separately, see README)
+.claude/skills/

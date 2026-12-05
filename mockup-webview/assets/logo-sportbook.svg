@@ -1,6 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 156 36" fill="none">
-  <rect x="2" y="4" width="28" height="28" rx="9" fill="#D92D43"/>
+  <defs>
+    <linearGradient id="g" x1="2" y1="4" x2="30" y2="32" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2C7A55"/>
+      <stop offset="1" stop-color="#163C2B"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="4" width="28" height="28" rx="9" fill="url(#g)"/>
   <path d="M10.5 18.5L14.5 22.5L22 13.5" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="38" y="24" font-family="Inter, Segoe UI, sans-serif" font-weight="800" font-size="18" letter-spacing="-0.4" fill="#111827">jaga</text>
-  <text x="76" y="24" font-family="Inter, Segoe UI, sans-serif" font-weight="600" font-size="18" letter-spacing="-0.4" fill="#D92D43">.sport</text>
+  <text x="38" y="24" font-family="Plus Jakarta Sans, Inter, Segoe UI, sans-serif" font-weight="800" font-size="18" letter-spacing="-0.4" fill="#13211A">jaga</text>
+  <text x="75" y="24" font-family="Plus Jakarta Sans, Inter, Segoe UI, sans-serif" font-weight="600" font-size="18" letter-spacing="-0.4" fill="#1E5A3F">.sport</text>
 </svg>

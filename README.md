@@ -31,3 +31,19 @@ system-booking/
 2. Pada bagian **Build and deployment** $\rightarrow$ **Source**, pilih **Deploy from a branch**.
 3. Pilih branch **`main`** dan folder **`/ (root)`**, lalu klik **Save**.
 4. Akses live demo di `https://sayyidazizii.github.io/system-booking/`.
+
+## Halaman Cari di Peta
+APK Customer punya halaman peta (buka dari kolom pencarian di Beranda, ikon layanan olahraga, atau tombol peta di tab Jelajah). Peta memakai [Leaflet](https://leafletjs.com) dengan tile [OpenStreetMap](https://www.openstreetmap.org/copyright), jadi butuh koneksi internet. Lokasi pengguna masih disimulasikan di `userLocation` pada `mockup-webview/js/data.js`, dan koordinat tiap venue ada di field `lat`/`lng`.
+
+## Desain & Skill Hallmark
+Prototipe ini dipoles mengikuti skill anti AI-slop [Hallmark](https://github.com/nutlope/hallmark) (MIT). Skill-nya tidak ikut di repo; pasang di proyek dengan `npx skills add nutlope/hallmark` (atau salin `skills/hallmark` dari repo Hallmark ke `.claude/skills/hallmark`). Cek ulang setelah mengubah tampilan:
+```bash
+node .claude/skills/hallmark/scripts/sloplint.mjs mockup-webview/index.html mockup-webview/css/style.css index.html --scope app
+```
+
+## Aset Gambar
+Gambar venue, promo, dan layar pembuka di `mockup-webview/assets/images/` adalah render udara (tampak atas) yang dibuat dengan skrip, bukan foto tempat nyata. Skripnya ada di `tools/render_courts.py` (Python + numpy, Pillow, scipy):
+```bash
+python tools/render_courts.py mockup-webview/assets/images
+```
+Skrip juga menulis `pins.json`, posisi tiap lapangan pada gambar (dalam persen). Angka itu disalin ke field `pin` pada data lapangan di `mockup-webview/js/data.js` dan dipakai untuk label lapangan yang bisa diketuk di halaman Detail Venue.

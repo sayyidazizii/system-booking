@@ -2,33 +2,88 @@
   const D = window.MOCK_DATA;
 
   const ICONS = {
-    home: '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V9.5"/></svg>',
-    search: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7.5"/><path d="m20 20-3.5-3.5"/></svg>',
-    ticket: '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2a2 2 0 0 0 0-4V9Z"/><path d="M13 7v10"/></svg>',
-    user: '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20a8 8 0 0 1 16 0"/></svg>',
-    store: '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9 5 4h14l2 5"/><path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>',
-    layers: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 4.5-9 4.5-9-4.5L12 3Z"/><path d="m3 12 9 4.5 9-4.5"/><path d="m3 16.5 9 4.5 9-4.5"/></svg>',
-    qr: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM19 14v5h-5"/></svg>',
-    alert: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5h.01"/></svg>',
-    pin: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5a7 7 0 1 0-14 0C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>',
-    star: '<svg width="13" height="13" viewBox="0 0 24 24" fill="#F59E0B" stroke="#F59E0B" stroke-width="1.5"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>',
-    back: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>',
-    calendar: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>',
-    ban: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m5.6 5.6 12.8 12.8"/></svg>',
-    wallet: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M16 12h5"/></svg>',
-    refund: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>',
+    home: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V9.5"/></svg>',
+    search: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7.5"/><path d="m20 20-3.5-3.5"/></svg>',
+    ticket: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2a2 2 0 0 0 0-4V9Z"/><path d="M13 7v10"/></svg>',
+    user: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20a8 8 0 0 1 16 0"/></svg>',
+    store: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9 5 4h14l2 5"/><path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>',
+    layers: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 4.5-9 4.5-9-4.5L12 3Z"/><path d="m3 12 9 4.5 9-4.5"/><path d="m3 16.5 9 4.5 9-4.5"/></svg>',
+    qr: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM19 14v5h-5"/></svg>',
+    alert: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5h.01"/></svg>',
+    pin: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5a7 7 0 1 0-14 0C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>',
+    star: '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" class="ic-star"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>',
+    back: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>',
+    calendar: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="20" height="20" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>',
+    ban: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m5.6 5.6 12.8 12.8"/></svg>',
+    wallet: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M16 12h5"/></svg>',
+    refund: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>',
     scale: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7h14M5 7l-2 6h4l-2-6ZM19 7l-2 6h4l-2-6Z"/></svg>',
-    activity: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>'
+    activity: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>',
+    bell: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8"/><path d="M10.3 20a1.9 1.9 0 0 0 3.4 0"/></svg>',
+    chev: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>',
+    chevDown: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>',
+    clock: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+    filter: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg>',
+    shield: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>',
+    help: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.4M12 17h.01"/></svg>',
+    bank: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10 12 4l9 6"/><path d="M5 10v8M9.7 10v8M14.3 10v8M19 10v8M3 20h18"/></svg>',
+    map: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 4-6 2.5v13.5l6-2.5 6 2.5 6-2.5v-13.5l-6 2.5-6-2.5Z"/><path d="M9 4v13.5M15 6.5V20"/></svg>',
+    padel: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="14" cy="9" rx="6" ry="6.5"/><path d="M10 13.6 4 20"/><circle cx="19" cy="19" r="2"/></svg>',
+    ball: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m12 7 4 3-1.5 4.5h-5L8 10l4-3Z"/><path d="M12 3v4M21 10.5l-5-.5M17.5 19.5l-3-5M6.5 19.5l3-5M3 10.5l5-.5"/></svg>',
+    pitch: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M12 5v14"/><circle cx="12" cy="12" r="2.5"/><path d="M3 9.5h3v5H3M21 9.5h-3v5h3"/></svg>',
+    grid: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>',
+    plus: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>',
+    locate: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>',
+    arrowRight: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
+    arrowUpRight: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>',
+    heart: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg>',
+    heartFill: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg>',
+    sun: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4 7 17M17 7l1.4-1.4"/></svg>'
   };
 
   function icon(name) {
     return ICONS[name] || "";
   }
 
+  function statusBar(variant) {
+    return `
+      <div class="status-bar ${variant || ""}" aria-hidden="true">
+        <span>09:41</span>
+        <span class="sb-icons">
+          <svg width="17" height="11" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.5" y="5" width="3" height="6" rx="1"/><rect x="9" y="2.5" width="3" height="8.5" rx="1"/><rect x="13.5" y="0" width="3" height="11" rx="1"/></svg>
+          <svg width="15" height="11" viewBox="0 0 15 11" fill="currentColor"><path d="M7.5 2.2c2 0 3.9.8 5.3 2.1l1.1-1.1A9 9 0 0 0 7.5.6 9 9 0 0 0 1.1 3.2l1.1 1.1a7.5 7.5 0 0 1 5.3-2.1Zm0 3.2c1.1 0 2.2.4 3 1.2l1.1-1.1a5.9 5.9 0 0 0-8.2 0l1.1 1.1c.8-.8 1.9-1.2 3-1.2Zm0 3.1-1.6 1.6L7.5 11l1.6-1.9-1.6-1.6Z"/></svg>
+          <svg width="26" height="12" viewBox="0 0 26 12" fill="none"><rect x="0.5" y="0.5" width="22" height="11" rx="3.5" stroke="currentColor" opacity="0.4"/><rect x="2" y="2" width="17" height="8" rx="2" fill="currentColor"/><rect x="23.5" y="4" width="1.8" height="4" rx="0.9" fill="currentColor" opacity="0.5"/></svg>
+        </span>
+      </div>
+    `;
+  }
+
+  function qrBox(seedText) {
+    const n = 25;
+    let s = 0;
+    String(seedText || "jaga").split("").forEach((ch) => (s = (s * 31 + ch.charCodeAt(0)) % 233280));
+    const rnd = () => (s = (s * 9301 + 49297) % 233280) / 233280;
+    const inFinder = (x, y) => (x < 8 && y < 8) || (x >= n - 8 && y < 8) || (x < 8 && y >= n - 8);
+    let cells = "";
+    for (let y = 0; y < n; y++) {
+      for (let x = 0; x < n; x++) {
+        if (!inFinder(x, y) && rnd() > 0.5) cells += `<rect x="${x}" y="${y}" width="1" height="1"/>`;
+      }
+    }
+    const finder = (x, y) =>
+      `<rect x="${x + 0.5}" y="${y + 0.5}" width="6" height="6" fill="none" stroke="currentColor" stroke-width="1"/><rect x="${x + 2}" y="${y + 2}" width="3" height="3"/>`;
+    return `<div class="qr-box"><svg viewBox="0 0 ${n} ${n}" fill="currentColor" shape-rendering="crispEdges" role="img" aria-label="Kode QR">${finder(0, 0)}${finder(n - 7, 0)}${finder(0, n - 7)}${cells}</svg></div>`;
+  }
+
+  function navItem(attr, value, active, ic, label) {
+    return `<button class="nav-item ${active ? "active" : ""}" ${attr}="${value}" aria-label="${label}" ${active ? 'aria-current="page"' : ""}><span class="nav-ic">${icon(ic)}</span><span class="nav-label">${label}</span></button>`;
+  }
+
   const state = {
     role: "customer",
     customerTab: "home",
-    customerSubpage: null,
+    customerSubpage: "welcome",
+    favorites: [],
     selectedCategory: "ALL",
     selectedCity: "Semua Kota",
     searchQuery: "",
@@ -70,7 +125,14 @@
     disputes: JSON.parse(JSON.stringify(D.disputes)),
     commissions: JSON.parse(JSON.stringify(D.commissionRates)),
     kycMerchants: JSON.parse(JSON.stringify(D.kycMerchants)),
-    modal: null
+    modal: null,
+
+    // Map search
+    mapSelectedVenueId: null,
+    mapView: null,
+    mapFocus: null,
+    mapInstance: null,
+    detailFrom: null
   };
 
   function rp(num) {
@@ -200,31 +262,34 @@
   function renderCustomerWebview() {
     let bodyHtml = "";
     const showBottomNav = !state.customerSubpage;
+    const sub = state.customerSubpage;
+    const tab = state.customerTab;
 
-    if (state.customerSubpage === "detail") bodyHtml = renderVenueDetail();
-    else if (state.customerSubpage === "checkout") bodyHtml = renderCheckout();
-    else if (state.customerSubpage === "ticket_detail") bodyHtml = renderTicketDetail();
-    else if (state.customerSubpage === "refund_form") bodyHtml = renderRefundForm();
-    else if (state.customerTab === "home") bodyHtml = renderCustomerHome();
-    else if (state.customerTab === "venues") bodyHtml = renderCustomerVenues();
-    else if (state.customerTab === "tickets") bodyHtml = renderCustomerTickets();
-    else if (state.customerTab === "account") bodyHtml = renderCustomerAccount();
+    if (sub === "welcome") bodyHtml = renderWelcome();
+    else if (sub === "detail") bodyHtml = renderVenueDetail();
+    else if (sub === "map") bodyHtml = renderMapSearch();
+    else if (sub === "checkout") bodyHtml = renderCheckout();
+    else if (sub === "ticket_detail") bodyHtml = renderTicketDetail();
+    else if (sub === "refund_form") bodyHtml = renderRefundForm();
+    else if (tab === "home") bodyHtml = renderCustomerHome();
+    else if (tab === "venues") bodyHtml = renderCustomerVenues();
+    else if (tab === "tickets") bodyHtml = renderCustomerTickets();
+    else if (tab === "account") bodyHtml = renderCustomerAccount();
+
+    // Venue detail draws its own status bar over the hero photo
+    let bar = "";
+    if (sub !== "detail" && sub !== "welcome") {
+      const darkTop = !sub && tab === "account";
+      bar = statusBar(darkTop ? "dark" : "");
+    }
 
     const bottomNavHtml = showBottomNav
       ? `
         <nav class="bottom-nav" aria-label="Navigasi APK Customer">
-          <button class="nav-item ${state.customerTab === "home" ? "active" : ""}" data-ctab="home">
-            ${icon("home")}<span>Beranda</span>
-          </button>
-          <button class="nav-item ${state.customerTab === "venues" ? "active" : ""}" data-ctab="venues">
-            ${icon("search")}<span>Lapangan</span>
-          </button>
-          <button class="nav-item ${state.customerTab === "tickets" ? "active" : ""}" data-ctab="tickets">
-            ${icon("ticket")}<span>Tiket</span>
-          </button>
-          <button class="nav-item ${state.customerTab === "account" ? "active" : ""}" data-ctab="account">
-            ${icon("user")}<span>Akun</span>
-          </button>
+          ${navItem("data-ctab", "home", tab === "home", "home", "Beranda")}
+          ${navItem("data-ctab", "venues", tab === "venues", "search", "Jelajah")}
+          ${navItem("data-ctab", "tickets", tab === "tickets", "ticket", "Tiket")}
+          ${navItem("data-ctab", "account", tab === "account", "user", "Akun")}
         </nav>
       `
       : "";
@@ -232,6 +297,7 @@
     return `
       <div class="webview-stage">
         <main class="webview-shell">
+          ${bar}
           ${bodyHtml}
           ${bottomNavHtml}
         </main>
@@ -261,7 +327,6 @@
           .map(
             (c) => `
           <button class="cat-pill ${state.selectedCategory === c.id ? "active" : ""}" data-cat="${c.id}">
-            <img src="${c.icon}" alt="" />
             <span>${c.label}</span>
           </button>
         `
@@ -271,40 +336,152 @@
     `;
   }
 
+  // ---- Distance helpers (from the simulated GPS position) -----------------
+  function distanceKm(v) {
+    const u = D.userLocation;
+    const rad = (d) => (d * Math.PI) / 180;
+    const dLat = rad(v.lat - u.lat);
+    const dLng = rad(v.lng - u.lng);
+    const a = Math.sin(dLat / 2) ** 2 + Math.cos(rad(u.lat)) * Math.cos(rad(v.lat)) * Math.sin(dLng / 2) ** 2;
+    return 6371 * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+  }
+
+  function distanceLabel(v) {
+    const km = distanceKm(v);
+    return km < 1 ? `${Math.round(km * 1000)} m` : `${km.toFixed(km < 10 ? 1 : 0).replace(".", ",")} km`;
+  }
+
+  function shortPrice(n) {
+    return n >= 1000 ? `${Math.round(n / 1000)}rb` : String(n);
+  }
+
+  function byDistance(list) {
+    return [...list].sort((a, b) => distanceKm(a) - distanceKm(b));
+  }
+
+  const SERVICES = [
+    { label: "Padel", ic: "padel", attr: 'data-open-map data-map-cat="PADEL"' },
+    { label: "Futsal", ic: "ball", attr: 'data-open-map data-map-cat="FUTSAL"' },
+    { label: "Mini Soccer", ic: "pitch", attr: 'data-open-map data-map-cat="MINI_SOCCER"' },
+    { label: "Peta", ic: "map", attr: 'data-open-map data-map-cat="ALL"', strong: true },
+    { label: "Semua Venue", ic: "grid", attr: 'data-ctab="venues"' },
+    { label: "Tiket", ic: "ticket", attr: 'data-ctab="tickets"' },
+    { label: "Saldo", ic: "wallet", attr: 'data-ctab="account"' },
+    { label: "Bantuan", ic: "help", attr: 'data-ctab="account"' }
+  ];
+
+  function renderWelcome() {
+    return `
+      <div class="welcome">
+        <div class="welcome-media">
+          ${statusBar("overlay")}
+          <img src="assets/images/welcome-hero.jpg" alt="" />
+          <img class="welcome-logo" src="assets/logo-sportbook-light.svg" alt="jaga.sport" />
+        </div>
+        <div class="welcome-panel">
+          <h1>Main lebih teratur</h1>
+          <p>Cari lapangan, pilih jam kosong, bayar, dan langsung dapat tiket.</p>
+          <button class="btn btn-dark btn-pill" id="btn-welcome-start">Mulai ${icon("arrowRight")}</button>
+        </div>
+      </div>
+    `;
+  }
+
   function renderCustomerHome() {
     const filtered = getFilteredVenues();
+    const nearest = byDistance(state.venues).slice(0, 4);
     return `
-      <header class="app-header">
-        <img src="assets/logo-sportbook.svg" alt="jaga.sport" class="logo" />
-        <button class="city-btn" id="btn-city-modal">${icon("pin")} <span>${state.selectedCity}</span></button>
+      <header class="gx-head">
+        <div class="gx-hello">
+          <span>Halo, Budi</span>
+          <button class="gx-loc" id="btn-city-modal">${icon("pin")} ${state.selectedCity === "Semua Kota" ? D.userLocation.label : state.selectedCity} ${icon("chevDown")}</button>
+        </div>
+        <button class="gx-avatar" data-ctab="account" aria-label="Akun">BS</button>
       </header>
       <div class="app-content">
+        <div class="gx-search-wrap">
+          <button class="gx-search" data-open-map data-map-cat="ALL">
+            ${icon("search")}<span>Cari venue atau olahraga</span>
+          </button>
+        </div>
+
+        <section class="wallet">
+          <button class="wallet-bal" data-ctab="account">
+            <span class="wallet-name">${icon("wallet")} Saldo</span>
+            <strong>${rp(state.walletBalance)}</strong>
+          </button>
+          <div class="wallet-acts">
+            <button class="wallet-act" data-ctab="account"><span>${icon("plus")}</span>Isi</button>
+            <button class="wallet-act" data-ctab="tickets"><span>${icon("qr")}</span>Bayar</button>
+            <button class="wallet-act" data-ctab="tickets"><span>${icon("refund")}</span>Riwayat</button>
+          </div>
+        </section>
+
+        <section class="svc-grid" aria-label="Layanan">
+          ${SERVICES.map(
+            (s) => `
+            <button class="svc" ${s.attr}>
+              <span class="svc-ic ${s.strong ? "strong" : ""}">${icon(s.ic)}</span>
+              <span class="svc-label">${s.label}</span>
+            </button>
+          `
+          ).join("")}
+        </section>
+
+        <div class="sec-head" style="padding-top:8px;padding-bottom:0;">
+          <h2>Promo buat kamu</h2>
+        </div>
         <div class="promo-wrap">
           <div class="promo-track">
-            <div class="promo-card" data-open-venue="v1">
-              <img src="assets/images/banner-promo-1.png" alt="Promo Booking Padel dan Mini Soccer" />
-            </div>
-            <div class="promo-card" data-open-venue="v2">
-              <img src="assets/images/banner-promo-2.png" alt="Lapangan Standar Internasional" />
-            </div>
+            <article class="promo-card" data-open-venue="v3">
+              <img src="assets/images/promo-night-futsal.jpg" alt="" />
+              <div class="promo-copy">
+                <strong>Liga malam futsal</strong>
+                <span>Main jam 21.00 ke atas di Pancoran Sport Center</span>
+              </div>
+            </article>
+            <article class="promo-card" data-open-venue="v4">
+              <img src="assets/images/promo-morning.jpg" alt="" />
+              <div class="promo-copy">
+                <strong>Pagi lebih hemat</strong>
+                <span>Harga normal sebelum jam 10.00 di semua lapangan</span>
+              </div>
+            </article>
           </div>
         </div>
 
-        <div class="search-wrap">
-          <label class="search-box">
-            ${icon("search")}
-            <input type="text" id="input-search" placeholder="Cari venue padel, futsal, mini soccer..." value="${state.searchQuery}" />
-          </label>
+        <div class="sec-head">
+          <div>
+            <h2>Venue terdekat</h2>
+            <p>Dari ${D.userLocation.label}</p>
+          </div>
+          <button class="sec-link" data-open-map data-map-cat="ALL">Lihat peta</button>
         </div>
-
-        ${renderCategoryStrip()}
+        <div class="near-track">
+          ${nearest
+            .map(
+              (v) => `
+            <article class="near-card" data-open-venue="${v.id}">
+              <img src="${v.image}" alt="" loading="lazy" />
+              <div class="near-body">
+                <strong>${v.name}</strong>
+                <span>${distanceLabel(v)}, ${icon("star")} ${v.rating}</span>
+                <b>${rp(getVenueMinPrice(v, "ALL"))}<small> /jam</small></b>
+              </div>
+            </article>
+          `
+            )
+            .join("")}
+        </div>
 
         <div class="sec-head">
-          <h2>Lapangan Tersedia</h2>
-          <button class="sec-link" data-ctab="venues">Semua (${filtered.length})</button>
+          <div>
+            <h2>Populer minggu ini</h2>
+            <p>${filtered.length} venue${state.selectedCity !== "Semua Kota" ? ` di ${state.selectedCity}` : ""}</p>
+          </div>
+          <button class="sec-link" data-ctab="venues">Lihat semua</button>
         </div>
-
-        <div class="venue-list">
+        <div class="v-list">
           ${
             filtered.length === 0
               ? `<div class="card" style="text-align:center;color:var(--ink-muted);">Tidak ada venue yang cocok dengan filter ini.</div>`
@@ -315,158 +492,300 @@
     `;
   }
 
-  function renderCustomerVenues() {
-    const filtered = getFilteredVenues();
+  // ---- Search on map --------------------------------------------------------
+  function renderMapSearch() {
+    const list = byDistance(getFilteredVenues());
+    if (!list.some((v) => v.id === state.mapSelectedVenueId)) {
+      state.mapSelectedVenueId = list.length ? list[0].id : null;
+    }
     return `
-      <header class="app-header">
-        <strong style="font-size:15.5px;">Daftar Lapangan</strong>
-        <button class="city-btn" id="btn-city-modal">${icon("pin")} <span>${state.selectedCity}</span></button>
-      </header>
-      <div class="app-content">
-        <div class="search-wrap">
-          <label class="search-box">
+      <div class="map-screen">
+        <div id="venue-map" class="map-canvas" role="region" aria-label="Peta venue"></div>
+
+        <div class="map-top">
+          <button class="back-btn map-back" id="btn-map-back" aria-label="Kembali">${icon("back")}</button>
+          <label class="search-box map-search">
             ${icon("search")}
-            <input type="text" id="input-search" placeholder="Filter nama venue atau alamat..." value="${state.searchQuery}" />
+            <input type="text" id="input-search" placeholder="Cari venue di peta" value="${state.searchQuery}" />
           </label>
         </div>
-        ${renderCategoryStrip()}
-        <div class="venue-list">
-          ${filtered.map((v) => renderVenueCard(v)).join("")}
+        <div class="map-chips">${renderCategoryStrip()}</div>
+
+        <button class="map-locate" id="btn-map-locate" aria-label="Ke lokasi saya">${icon("locate")}</button>
+
+        <section class="map-sheet" aria-label="Hasil pencarian">
+          <div class="sheet-handle" aria-hidden="true"></div>
+          <div class="sheet-head">
+            <h2>${list.length} venue ditemukan</h2>
+            <span>Urut dari yang terdekat</span>
+          </div>
+          <div class="sheet-list">
+            ${
+              list.length === 0
+                ? `<div class="map-empty">Belum ada venue yang cocok. Coba olahraga lain atau hapus kata kunci.</div>`
+                : list
+                    .map((v) => {
+                      const on = v.id === state.mapSelectedVenueId;
+                      return `
+                <article class="map-row ${on ? "on" : ""}" data-map-pick="${v.id}">
+                  <img src="${v.image}" alt="" loading="lazy" />
+                  <div class="map-row-body">
+                    <strong>${v.name}</strong>
+                    <span>${distanceLabel(v)}, ${v.sports.map((s) => D.sportLabels[s]).join(" dan ")}</span>
+                    <span class="map-row-price">${icon("star")} ${v.rating}<b>${rp(getVenueMinPrice(v, state.selectedCategory))}/jam</b></span>
+                  </div>
+                  ${on ? `<button class="btn btn-primary btn-sm" data-open-venue="${v.id}">Pilih</button>` : ""}
+                </article>
+              `;
+                    })
+                    .join("")
+            }
+            <div class="map-credit">Peta &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a></div>
+          </div>
+        </section>
+      </div>
+    `;
+  }
+
+  function mountMap() {
+    const el = document.getElementById("venue-map");
+    if (!el) return;
+    if (!window.L) {
+      el.innerHTML = `<div class="map-empty" style="padding-top:140px;">Peta butuh koneksi internet untuk dimuat.</div>`;
+      return;
+    }
+    const list = byDistance(getFilteredVenues());
+    const sheetPx = Math.round(el.clientHeight * 0.44);
+    const map = L.map(el, { zoomControl: false, attributionControl: false });
+    state.mapInstance = map;
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19 }).addTo(map);
+
+    const u = D.userLocation;
+    L.marker([u.lat, u.lng], {
+      icon: L.divIcon({ className: "me-pin", html: "<span></span>", iconSize: [22, 22], iconAnchor: [11, 11] }),
+      keyboard: false
+    }).addTo(map);
+
+    list.forEach((v) => {
+      const on = v.id === state.mapSelectedVenueId;
+      const m = L.marker([v.lat, v.lng], {
+        icon: L.divIcon({
+          className: "pin-wrap",
+          html: `<div class="price-pin ${on ? "on" : ""}">${shortPrice(getVenueMinPrice(v, state.selectedCategory))}</div>`,
+          iconSize: [80, 34],
+          iconAnchor: [40, 34]
+        }),
+        zIndexOffset: on ? 1000 : 0,
+        title: v.name
+      }).addTo(map);
+      m.on("click", () => {
+        state.mapSelectedVenueId = v.id;
+        state.mapView = { center: map.getCenter(), zoom: map.getZoom() };
+        render();
+      });
+    });
+
+    const focus = state.mapFocus && list.find((v) => v.id === state.mapFocus);
+    if (focus) {
+      map.setView([focus.lat, focus.lng], 15, { animate: false });
+      map.panBy([0, sheetPx / 2], { animate: false });
+      state.mapFocus = null;
+      state.mapView = { center: map.getCenter(), zoom: map.getZoom() };
+    } else if (state.mapView) {
+      map.setView(state.mapView.center, state.mapView.zoom, { animate: false });
+    } else {
+      // Open on the area around the customer; far cities stay reachable by panning or the list
+      const near = list.filter((v) => distanceKm(v) <= 25);
+      const pts = (near.length ? near : list).map((v) => [v.lat, v.lng]).concat([[u.lat, u.lng]]);
+      map.fitBounds(pts, { paddingTopLeft: [40, 130], paddingBottomRight: [40, sheetPx + 20], maxZoom: 15 });
+    }
+    map.on("moveend", () => {
+      state.mapView = { center: map.getCenter(), zoom: map.getZoom() };
+    });
+  }
+
+  function freeSlotCount(v, dateId) {
+    let n = 0;
+    v.courts.forEach((c) => {
+      if (state.selectedCategory !== "ALL" && c.sport !== state.selectedCategory) return;
+      D.slotTemplates.forEach((t) => {
+        if (getSlotInfo(c.id, dateId, t.time).status === "available") n++;
+      });
+    });
+    return n;
+  }
+
+  function renderDateStrip(attr, activeId) {
+    return `
+      <div class="week-strip">
+        ${D.dates
+          .map((d) => {
+            const [num] = d.label.split(" ");
+            return `<button class="week-day ${d.id === activeId ? "active" : ""}" ${attr}="${d.id}"><small>${d.day}</small><span>${num}</span></button>`;
+          })
+          .join("")}
+      </div>
+    `;
+  }
+
+  function renderCustomerVenues() {
+    const filtered = byDistance(getFilteredVenues());
+    const dateLabel = (D.dates.find((d) => d.id === state.selectedDateId) || D.dates[0]).label;
+    return `
+      <header class="xp-head">
+        <label class="search-box xp-search">
+          ${icon("search")}
+          <input type="text" id="input-search" placeholder="Cari venue" value="${state.searchQuery}" />
+        </label>
+        <button class="xp-map" data-open-map data-map-cat="" aria-label="Lihat di peta">${icon("map")}</button>
+      </header>
+      <div class="app-content">
+        <div class="xp-sticky">
+          ${renderDateStrip("data-date", state.selectedDateId)}
+          ${renderCategoryStrip()}
+        </div>
+        <div class="v-list" style="padding-top:4px;">
+          ${
+            filtered.length === 0
+              ? `<div class="card" style="text-align:center;color:var(--ink-muted);">Tidak ada venue yang cocok dengan filter ini.</div>`
+              : filtered.map((v) => renderVenueCard(v, { dateId: state.selectedDateId, dateLabel })).join("")
+          }
         </div>
       </div>
     `;
   }
 
-  function renderVenueCard(v) {
+  function renderVenueCard(v, opts) {
     const minPrice = getVenueMinPrice(v, state.selectedCategory);
+    const sports = v.sports.map((s) => D.sportLabels[s]).join(", ");
+    const free = opts ? freeSlotCount(v, opts.dateId) : null;
     return `
-      <article class="venue-card" data-open-venue="${v.id}">
-        <div class="venue-thumb">
-          <img src="${v.image}" alt="${v.name}" />
-          <div style="position:absolute;top:10px;left:10px;display:flex;gap:5px;flex-wrap:wrap;">
-            ${v.sports
-              .map(
-                (s) => `<span class="venue-sport-tag" style="position:static;">${D.sportLabels[s]}</span>`
-              )
-              .join("")}
-          </div>
+      <article class="v-card" data-open-venue="${v.id}">
+        <div class="v-media">
+          <img src="${v.image}" alt="Tampak atas ${v.name}" loading="lazy" />
+          <span class="v-rate">${icon("star")} ${v.rating}</span>
+          <span class="v-go" aria-hidden="true">${icon("arrowUpRight")}</span>
         </div>
-        <div class="venue-body">
-          <div class="venue-row-top">
-            <h3 class="venue-title">${v.name}</h3>
-            <span class="venue-rating">${icon("star")} ${v.rating}</span>
+        <div class="v-body">
+          <h3>${v.name}</h3>
+          <p class="v-price"><b>${rp(minPrice)}</b> /jam</p>
+          <div class="v-pills">
+            <span>${icon("pin")} ${distanceLabel(v)}</span>
+            <span>${icon("layers")} ${sports}</span>
+            <span>${icon(v.setting === "Indoor" ? "home" : "sun")} ${v.setting}</span>
           </div>
-          <div class="venue-meta">${v.city} • ${v.distance} • ${v.courts.length} lapangan</div>
-          <div class="venue-foot">
-            <div class="price-tag">
-              <span>Mulai </span><strong>${rp(minPrice)}</strong><span>/jam</span>
-            </div>
-            <span class="badge b-ok">Pilih Jadwal</span>
-          </div>
+          ${
+            free !== null
+              ? `<p class="v-free">${free > 0 ? `${free} jam kosong pada ${opts.dateLabel}` : `Penuh pada ${opts.dateLabel}`}</p>`
+              : ""
+          }
         </div>
       </article>
     `;
   }
 
+  function shortCourt(name) {
+    return name.replace(/\s*\(.*\)\s*/, "");
+  }
+
   function renderVenueDetail() {
     const venue = state.venues.find((v) => v.id === state.selectedVenueId) || state.venues[0];
-    if (!venue.sports.includes(state.selectedVenueSport)) {
-      state.selectedVenueSport = venue.sports[0];
-    }
-    const sportCourts = venue.courts.filter((c) => c.sport === state.selectedVenueSport);
-    const court = sportCourts.find((c) => c.id === state.selectedCourtId) || sportCourts[0];
-    if (court) state.selectedCourtId = court.id;
+    const court = venue.courts.find((c) => c.id === state.selectedCourtId) || venue.courts[0];
+    state.selectedCourtId = court.id;
+    state.selectedVenueSport = court.sport;
+    const idx = venue.courts.indexOf(court);
     const totalSelected = state.selectedSlots.reduce((acc, s) => acc + s.price, 0);
+    const fav = state.favorites.includes(venue.id);
 
     return `
-      <header class="sub-header">
-        <button class="back-btn" id="btn-back-home" aria-label="Kembali">${icon("back")}</button>
-        <div>
-          <div style="font-size:14.5px;font-weight:700;">${venue.name}</div>
-          <div style="font-size:11.5px;color:var(--ink-muted);">${venue.address}</div>
+      <div class="app-content" style="padding-bottom:${state.selectedSlots.length ? 120 : 32}px;">
+        <div class="court-hero">
+          ${statusBar("overlay")}
+          <div class="court-bar">
+            <button class="round-btn" id="btn-back-home" aria-label="Kembali">${icon("back")}</button>
+            <span>Detail Venue</span>
+            <button class="round-btn ${fav ? "on" : ""}" id="btn-fav" aria-label="${fav ? "Hapus dari favorit" : "Simpan ke favorit"}" aria-pressed="${fav}">${icon(fav ? "heartFill" : "heart")}</button>
+          </div>
+          <div class="court-map">
+          <img src="${venue.image}" alt="Tampak atas ${venue.name}" />
+          ${venue.courts
+            .filter((c) => c.pin)
+            .map(
+              (c) => `
+            <button class="court-pin ${c.id === court.id ? "on" : ""}" style="left:${Math.min(Math.max(c.pin[0], 16), 82)}%;top:${c.pin[1]}%;" data-pin-court="${c.id}">
+              ${shortCourt(c.name)}
+            </button>
+          `
+            )
+            .join("")}
+          </div>
         </div>
-      </header>
-      <div class="app-content" style="padding-bottom:92px;">
-        <img src="${venue.image}" alt="${venue.name}" style="width:100%;height:165px;object-fit:cover;display:block;" />
-        <div class="pad-box">
-          <div class="card">
-            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;flex-wrap:wrap;gap:6px;">
-              <div style="display:flex;gap:5px;flex-wrap:wrap;">
-                ${venue.sports.map((s) => `<span class="badge b-muted">${D.sportLabels[s]}</span>`).join("")}
-              </div>
-              <span class="venue-rating">${icon("star")} ${venue.rating} (${venue.reviews} ulasan)</span>
-            </div>
-            <div class="facility-list">
-              ${venue.facilities.map((f) => `<span class="facility-chip">${f}</span>`).join("")}
-            </div>
+
+        <section class="court-panel">
+          <h1>${venue.name}</h1>
+          <p class="court-sub">${icon("pin")} ${distanceLabel(venue)}, ${venue.city}</p>
+          <div class="court-stats">
+            <div><b>${venue.rating}</b><span>Rating</span></div>
+            <div class="big"><b>${idx + 1}</b><span>Lapangan dari ${venue.courts.length}</span></div>
+            <div><b>${shortPrice(court.basePrice)}</b><span>Mulai /jam</span></div>
+          </div>
+          <div class="court-now">
+            <strong>${court.name}</strong>
+            <span>${D.sportLabels[court.sport]}, ${court.surface}, ${venue.setting}</span>
+          </div>
+          <div class="court-steps">
+            <button class="btn btn-light btn-pill" data-court-step="-1" aria-label="Lapangan sebelumnya">${icon("back")}</button>
+            <button class="btn btn-dark btn-pill" data-court-step="1" aria-label="Lapangan berikutnya">${icon("arrowRight")}</button>
+          </div>
+        </section>
+
+        <div class="pad-box" style="padding-top:8px;">
+          <div class="step-label">Pilih tanggal</div>
+          ${renderDateStrip("data-date", state.selectedDateId)}
+
+          <div class="step-label" style="justify-content:space-between;">
+            <span>Pilih jam</span>
+            <span style="font-size:11.5px;font-weight:600;color:var(--ink-muted);">Bisa lebih dari 1</span>
+          </div>
+          <div class="legend-row">
+            <span><i class="dot-legend" style="background:var(--surface);border:1px solid var(--border-strong);"></i>Tersedia</span>
+            <span><i class="dot-legend" style="background:var(--accent);"></i>Dipilih</span>
+            <span><i class="dot-legend" style="background:var(--warn-border);"></i>Ditahan</span>
+            <span><i class="dot-legend" style="background:var(--surface-subtle);border:1px solid var(--border);"></i>Terisi</span>
+          </div>
+          <div class="slot-grid">
+            ${D.slotTemplates
+              .map((tpl) => {
+                const info = getSlotInfo(court.id, state.selectedDateId, tpl.time);
+                const price = getSlotPrice(court, state.selectedDateId, tpl.mult);
+                const isSel = state.selectedSlots.some((s) => s.time === tpl.time);
+                let cls = "slot-available";
+                let sub = rp(price);
+                if (info.status === "hold") {
+                  cls = "slot-hold";
+                  sub = info.by || "Sedang dipesan";
+                } else if (info.status === "booked" || info.status === "walkin") {
+                  cls = "slot-booked";
+                  sub = info.status === "walkin" ? "Terisi (walk-in)" : "Sudah dipesan";
+                } else if (isSel) {
+                  cls = "slot-selected";
+                  sub = `${rp(price)}, dipilih`;
+                }
+                const tierTag = tpl.tier === "Jam Sibuk" ? `<span class="tier">Jam sibuk</span>` : "";
+                return `
+                  <button class="slot-btn ${cls}" data-slot-time="${tpl.time}" data-slot-price="${price}" data-slot-status="${info.status}">
+                    ${tierTag}
+                    <div class="time">${tpl.time}</div>
+                    <div class="sub">${sub}</div>
+                  </button>
+                `;
+              })
+              .join("")}
           </div>
 
-          <div class="card">
-            <div class="card-title">1. Pilih Jenis Olahraga</div>
-            <div class="court-tabs" style="margin-bottom:12px;">
-              ${venue.sports
-                .map((s) => {
-                  const cnt = venue.courts.filter((c) => c.sport === s).length;
-                  return `<button class="court-tab ${s === state.selectedVenueSport ? "active" : ""}" style="${s === state.selectedVenueSport ? "background:var(--accent);border-color:var(--accent);" : ""}" data-vsport="${s}">${D.sportLabels[s]} (${cnt})</button>`;
-                })
-                .join("")}
-            </div>
-
-            <div class="card-title">2. Pilih Lapangan</div>
-            <div class="court-tabs">
-              ${sportCourts
-                .map(
-                  (c) => `<button class="court-tab ${c.id === court.id ? "active" : ""}" data-court="${c.id}">${c.name}</button>`
-                )
-                .join("")}
-            </div>
-
-            <div class="card-title">3. Pilih Tanggal &amp; Jam</div>
-            <div class="date-strip">
-              ${D.dates
-                .map(
-                  (d) => `
-                <button class="date-pill ${d.id === state.selectedDateId ? "active" : ""}" data-date="${d.id}">
-                  <small>${d.day}</small><strong>${d.label}</strong>
-                </button>
-              `
-                )
-                .join("")}
-            </div>
-
-            <div class="legend-row">
-              <span><i class="dot-legend" style="background:var(--ok);"></i>Tersedia</span>
-              <span><i class="dot-legend" style="background:var(--warn);"></i>Hold 15m</span>
-              <span><i class="dot-legend" style="background:var(--border-strong);"></i>Terisi</span>
-            </div>
-
-            <div class="slot-grid">
-              ${D.slotTemplates
-                .map((tpl) => {
-                  const info = getSlotInfo(court.id, state.selectedDateId, tpl.time);
-                  const price = getSlotPrice(court, state.selectedDateId, tpl.mult);
-                  const isSel = state.selectedSlots.some((s) => s.time === tpl.time);
-                  let cls = "slot-available";
-                  let sub = `${rp(price)} • ${tpl.tier}`;
-                  if (info.status === "hold") {
-                    cls = "slot-hold";
-                    sub = info.by || "Sedang dipesan";
-                  } else if (info.status === "booked" || info.status === "walkin") {
-                    cls = "slot-booked";
-                    sub = info.status === "walkin" ? "Terisi (Walk-in)" : "Terisi";
-                  } else if (isSel) {
-                    cls = "slot-selected";
-                    sub = `${rp(price)} • Dipilih`;
-                  }
-                  return `
-                    <button class="slot-btn ${cls}" data-slot-time="${tpl.time}" data-slot-price="${price}" data-slot-status="${info.status}">
-                      <div class="time">${tpl.time}</div>
-                      <div class="sub">${sub}</div>
-                    </button>
-                  `;
-                })
-                .join("")}
-            </div>
+          <div class="step-label">Fasilitas</div>
+          <div class="facility-list">
+            ${venue.facilities.map((f) => `<span class="facility-chip">${f}</span>`).join("")}
           </div>
         </div>
       </div>
@@ -475,10 +794,10 @@
           ? `
         <div class="sticky-cta">
           <div class="price-tag">
-            <div style="font-size:11px;color:var(--ink-muted);">${D.sportLabels[state.selectedVenueSport]} • ${state.selectedSlots.length} jam</div>
-            <div style="font-size:16px;font-weight:800;">${rp(totalSelected)}</div>
+            <small>${shortCourt(court.name)}, ${state.selectedSlots.length} jam</small>
+            <strong style="font-size:18px;">${rp(totalSelected)}</strong>
           </div>
-          <button class="btn btn-primary" id="btn-go-checkout">Lanjut Bayar</button>
+          <button class="btn btn-dark btn-pill" id="btn-go-checkout">Lanjut bayar</button>
         </div>
       `
           : ""
@@ -489,49 +808,50 @@
   function renderCheckout() {
     const b = state.pendingBooking;
     if (!b) return "";
+    const methods = [
+      { id: "QRIS", label: "QRIS", desc: "Semua bank & e-wallet", tag: "Instan" },
+      { id: "VA_BCA", label: "Virtual Account", desc: "BCA / Mandiri / BNI", tag: "Otomatis" },
+      { id: "EWALLET_GOPAY", label: "E-Wallet", desc: "GoPay / OVO / DANA", tag: "Instan" }
+    ];
     return `
       <header class="sub-header">
         <button class="back-btn" id="btn-cancel-checkout" aria-label="Batalkan">${icon("back")}</button>
         <div>
-          <div style="font-size:14.5px;font-weight:700;">Pembayaran</div>
+          <div style="font-size:15px;font-weight:800;">Pembayaran</div>
           <div style="font-size:11.5px;color:var(--ink-muted);">${b.id}</div>
         </div>
       </header>
       <div class="app-content pad-box">
         <div class="timer-banner">
           <div>
-            <div style="font-size:12px;font-weight:700;color:var(--warn-ink);">Batas Waktu Pembayaran</div>
-            <div style="font-size:11px;color:var(--warn-ink);">Jadwal terbuka kembali jika waktu habis</div>
+            <div style="font-size:12.5px;font-weight:700;color:var(--warn-ink);">Selesaikan pembayaran dalam</div>
+            <div style="font-size:11px;color:var(--warn-ink);opacity:.85;">Slot dibuka kembali jika waktu habis</div>
           </div>
           <div class="timer-clock" id="checkout-clock">${formatClock(state.countdownSec)}</div>
         </div>
 
         <div class="card">
           <div class="card-title">Ringkasan Pesanan</div>
-          <div style="font-size:13px;font-weight:700;">${b.venueName}</div>
-          <div style="font-size:12px;color:var(--ink-muted);margin-bottom:10px;">${b.courtName} • ${b.dateLabel}</div>
-          <div style="display:flex;justify-content:space-between;font-size:12.5px;margin-bottom:5px;">
-            <span>Sewa (${b.slots.join(", ")})</span><span>${rp(b.price)}</span>
-          </div>
-          <div style="display:flex;justify-content:space-between;font-size:12.5px;padding-bottom:8px;border-bottom:1px solid var(--border);">
-            <span>Biaya Layanan</span><span>${rp(b.fee)}</span>
-          </div>
-          <div style="display:flex;justify-content:space-between;font-size:15px;font-weight:800;margin-top:8px;">
-            <span>Total</span><span style="color:var(--accent);">${rp(b.total)}</span>
-          </div>
+          <div style="font-size:14px;font-weight:700;">${b.venueName}</div>
+          <div style="font-size:12px;color:var(--ink-muted);margin:2px 0 12px;">${b.courtName}, ${b.dateLabel}</div>
+          <div class="sum-row"><span>Sewa ${b.slots.length} jam (${b.slots.join(", ")})</span><span>${rp(b.price)}</span></div>
+          <div class="sum-row"><span>Biaya layanan</span><span>${rp(b.fee)}</span></div>
+          <div class="sum-total"><span>Total Bayar</span><span style="color:var(--accent);">${rp(b.total)}</span></div>
         </div>
 
         <div class="card">
           <div class="card-title">Metode Pembayaran</div>
-          ${[
-            { id: "QRIS", label: "QRIS (Semua Bank & E-Wallet)", tag: "Instan" },
-            { id: "VA_BCA", label: "Virtual Account (BCA / Mandiri / BNI)", tag: "Otomatis" },
-            { id: "EWALLET_GOPAY", label: "E-Wallet (GoPay / OVO / Dana)", tag: "Instan" }
-          ]
+          ${methods
             .map(
               (m) => `
             <div class="pay-option ${state.paymentMethod === m.id ? "active" : ""}" data-pay="${m.id}">
-              <span style="font-size:12.5px;font-weight:600;">${m.label}</span>
+              <span style="display:flex;align-items:center;gap:12px;">
+                <span class="pay-radio"></span>
+                <span>
+                  <span style="display:block;font-size:13px;font-weight:700;">${m.label}</span>
+                  <span style="display:block;font-size:11.5px;color:var(--ink-muted);">${m.desc}</span>
+                </span>
+              </span>
               <span class="badge ${state.paymentMethod === m.id ? "b-accent" : "b-muted"}">${m.tag}</span>
             </div>
           `
@@ -541,62 +861,84 @@
           ${
             state.paymentMethod === "QRIS"
               ? `
-            <div style="text-align:center;margin-top:10px;">
-              <div class="qr-box"><div class="qr-pattern"></div></div>
-              <div style="font-size:11px;color:var(--ink-muted);">Pindai kode QR menggunakan aplikasi pembayaran Anda</div>
+            <div style="text-align:center;margin-top:6px;">
+              ${qrBox(b.id)}
+              <div style="font-size:11.5px;color:var(--ink-muted);">Pindai kode QR dengan aplikasi bank atau e-wallet Anda</div>
             </div>
           `
               : `
-            <div style="background:var(--surface-subtle);border-radius:var(--radius-md);padding:10px;margin-top:8px;text-align:center;">
-              <div style="font-size:11px;color:var(--ink-muted);">Nomor Virtual Account (${state.paymentMethod})</div>
-              <div style="font-size:15.5px;font-weight:700;letter-spacing:1px;margin-top:2px;">8801 2026 0084 9912</div>
+            <div style="background:var(--surface-subtle);border-radius:var(--radius-md);padding:14px;margin-top:8px;text-align:center;">
+              <div style="font-size:11.5px;color:var(--ink-muted);">Nomor Virtual Account (${state.paymentMethod})</div>
+              <div style="font-size:18px;font-weight:800;letter-spacing:1.5px;margin-top:4px;font-variant-numeric:tabular-nums;">8801 2026 0084 9912</div>
             </div>
           `
           }
         </div>
 
-        <div class="card" style="background:var(--info-soft);border-color:var(--info-border);">
-          <div style="font-size:12px;font-weight:700;color:var(--info-ink);margin-bottom:8px;">Uji Simulasi Webhook Payment Gateway</div>
+        <div class="card" style="background:var(--info-soft);border-color:var(--info-border);box-shadow:none;">
+          <div style="font-size:12px;font-weight:700;color:var(--info-ink);margin-bottom:10px;">Simulasi Webhook Payment Gateway (demo)</div>
           <div style="display:flex;flex-direction:column;gap:8px;">
-            <button class="btn btn-ok btn-block" id="btn-sim-paid">Simulasi Bayar Lunas (Terbit Tiket)</button>
-            <button class="btn btn-outline-danger btn-block" id="btn-sim-expire">Simulasi Waktu Habis (Slot Terbuka)</button>
+            <button class="btn btn-primary btn-block" id="btn-sim-paid">Simulasi Bayar Lunas</button>
+            <button class="btn btn-outline-danger btn-block" id="btn-sim-expire">Simulasi Waktu Habis</button>
           </div>
         </div>
       </div>
     `;
   }
 
+  function bookingBadge(b) {
+    if (b.refund && b.refund.status === "COMPLETED") return `<span class="badge b-info">Refund Selesai</span>`;
+    if (b.refund && b.refund.status === "UNDER_REVIEW") return `<span class="badge b-warn">Refund Dicek</span>`;
+    if (b.status === "EXPIRED") return `<span class="badge b-muted">Kedaluwarsa</span>`;
+    if (b.status === "CANCELLED") return `<span class="badge b-danger">Dibatalkan</span>`;
+    return `<span class="badge b-ok">Lunas</span>`;
+  }
+
+  function venueImage(venueId) {
+    const v = state.venues.find((x) => x.id === venueId);
+    return v ? v.image : "assets/images/venue-kemang.jpg";
+  }
+
   function renderCustomerTickets() {
     return `
-      <header class="app-header">
-        <strong style="font-size:15.5px;">Tiket Saya</strong>
-        <span class="badge b-ok">Saldo ${rp(state.walletBalance)}</span>
+      <header class="app-header" style="border-bottom:none;">
+        <h1 class="page-title">Tiket Saya</h1>
+        <span class="badge b-accent">${icon("wallet")} ${rp(state.walletBalance)}</span>
       </header>
-      <div class="app-content pad-box">
-        ${state.bookings
-          .map((b) => {
-            let badge = `<span class="badge b-ok">Lunas</span>`;
-            if (b.status === "EXPIRED") badge = `<span class="badge b-muted">Expired</span>`;
-            if (b.status === "CANCELLED") badge = `<span class="badge b-danger">Dibatalkan</span>`;
-            if (b.refund && b.refund.status === "COMPLETED") badge = `<span class="badge b-info">Refund Selesai</span>`;
-            if (b.refund && b.refund.status === "UNDER_REVIEW") badge = `<span class="badge b-warn">Refund Dicek</span>`;
-            return `
-              <div class="card" style="cursor:pointer;" data-open-ticket="${b.id}">
-                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
-                  <span style="font-size:11.5px;color:var(--ink-muted);font-weight:600;">${b.id}</span>
-                  ${badge}
+      <div class="app-content pad-box" style="padding-top:6px;">
+        ${
+          state.bookings.length === 0
+            ? `<div class="card" style="text-align:center;color:var(--ink-muted);">Belum ada tiket. Yuk booking lapangan pertamamu!</div>`
+            : state.bookings
+                .map(
+                  (b) => `
+              <article class="ticket" data-open-ticket="${b.id}">
+                <div class="ticket-top">
+                  <img class="ticket-thumb" src="${venueImage(b.venueId)}" alt="" />
+                  <div style="flex:1;min-width:0;">
+                    <div class="row-between" style="align-items:flex-start;">
+                      <div style="font-size:14.5px;font-weight:700;">${b.venueName}</div>
+                      ${bookingBadge(b)}
+                    </div>
+                    <div style="font-size:12px;color:var(--ink-muted);margin-top:2px;">${b.courtName}</div>
+                    <div style="font-size:12px;font-weight:600;margin-top:6px;display:flex;align-items:center;gap:5px;color:var(--ink-secondary);">
+                      ${icon("clock")} ${b.dateLabel}, ${b.slots.join(", ")}
+                    </div>
+                  </div>
                 </div>
-                <div style="font-size:14.5px;font-weight:700;">${b.venueName}</div>
-                <div style="font-size:12px;color:var(--ink-muted);margin-top:2px;">${b.courtName} • ${b.dateLabel}</div>
-                <div style="font-size:12.5px;font-weight:600;margin-top:4px;">${b.slots.join(", ")} WIB</div>
-                <div style="display:flex;justify-content:space-between;align-items:center;margin-top:10px;padding-top:10px;border-top:1px solid var(--border);">
-                  <strong>${rp(b.total)}</strong>
-                  <span style="font-size:12px;font-weight:600;color:var(--accent);">Detail Tiket</span>
+                <div class="ticket-cut"></div>
+                <div class="ticket-bottom">
+                  <div>
+                    <div style="font-size:11.5px;color:var(--ink-muted);">Kode booking</div>
+                    <div style="font-size:12.5px;font-weight:700;font-variant-numeric:tabular-nums;">${b.id}</div>
+                  </div>
+                  <span style="display:inline-flex;align-items:center;gap:2px;font-size:12.5px;font-weight:700;color:var(--accent);">Lihat tiket</span>
                 </div>
-              </div>
-            `;
-          })
-          .join("")}
+              </article>
+            `
+                )
+                .join("")
+        }
       </div>
     `;
   }
@@ -608,23 +950,32 @@
       <header class="sub-header">
         <button class="back-btn" id="btn-back-tickets" aria-label="Kembali">${icon("back")}</button>
         <div>
-          <div style="font-size:14.5px;font-weight:700;">Detail Tiket</div>
+          <div style="font-size:15px;font-weight:800;">E-Tiket</div>
           <div style="font-size:11.5px;color:var(--ink-muted);">${b.id}</div>
         </div>
       </header>
       <div class="app-content pad-box">
-        <div class="card" style="text-align:center;">
-          <span class="badge ${b.status === "CONFIRMED" ? "b-ok" : "b-muted"}">
-            ${b.status === "CONFIRMED" ? "Lunas &amp; Terkonfirmasi" : b.status}
-          </span>
-          <div style="font-size:16px;font-weight:800;margin-top:8px;">${b.venueName}</div>
-          <div style="font-size:12px;color:var(--ink-muted);margin-top:2px;">${b.courtName} • ${b.dateLabel}</div>
-          <div style="font-size:14px;font-weight:700;color:var(--accent);margin-top:4px;">${b.slots.join(", ")} WIB</div>
+        <div class="ticket" style="cursor:default;">
+          <div style="padding:18px 16px 16px;text-align:center;">
+            ${bookingBadge(b)}
+            <div style="font-size:18px;font-weight:800;letter-spacing:-0.01em;margin-top:10px;">${b.venueName}</div>
+            <div style="font-size:12.5px;color:var(--ink-muted);margin-top:2px;">${b.courtName}</div>
+            <div class="ticket-meta">
+              <div><small>Tanggal</small><b>${b.dateLabel}</b></div>
+              <div><small>Jam Main</small><b>${b.slots.join(", ")} WIB</b></div>
+              <div><small>Pembayaran</small><b>${b.method}</b></div>
+              <div><small>Total</small><b>${rp(b.total)}</b></div>
+            </div>
+          </div>
           ${
             b.status === "CONFIRMED"
               ? `
-            <div class="qr-box"><div class="qr-pattern"></div></div>
-            <div style="font-size:11.5px;color:var(--ink-muted);">Tunjukkan kode QR ini kepada petugas venue saat datang</div>
+            <div class="ticket-cut"></div>
+            <div style="padding:6px 16px 18px;text-align:center;">
+              ${qrBox(b.id)}
+              <div style="font-size:12px;font-weight:700;letter-spacing:.08em;">${b.id}</div>
+              <div style="font-size:11.5px;color:var(--ink-muted);margin-top:4px;">Tunjukkan QR ini ke petugas venue saat check-in</div>
+            </div>
           `
               : ""
           }
@@ -634,29 +985,29 @@
           b.refund
             ? `
           <div class="card">
-            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
-              <strong style="font-size:13.5px;">Status Refund</strong>
+            <div class="row-between" style="margin-bottom:10px;">
+              <strong style="font-size:14px;">Status Refund</strong>
               <span class="badge ${b.refund.status === "COMPLETED" ? "b-ok" : "b-warn"}">${b.refund.status}</span>
             </div>
-            <div style="font-size:12.5px;margin-bottom:10px;color:var(--ink-secondary);">
+            <div style="font-size:12.5px;margin-bottom:14px;color:var(--ink-secondary);">
               Dana kembali: <strong style="color:var(--ink);">${rp(b.refund.amount)}</strong> (${b.refund.percent}%)<br/>
               Tujuan: ${b.refund.target}
             </div>
             <div class="stepper">
               <div class="step-item">
-                <strong style="font-size:12px;">1. Diajukan &amp; Slot Dibuka</strong>
-                <div style="font-size:11px;color:var(--ink-muted);">Jam main kembali tersedia untuk penyewa lain</div>
+                <strong style="font-size:12.5px;">Diajukan &amp; slot dibuka</strong>
+                <div style="font-size:11.5px;color:var(--ink-muted);">Jam main kembali tersedia untuk penyewa lain</div>
               </div>
               <div class="step-item">
-                <strong style="font-size:12px;">2. Verifikasi Kebijakan H-${b.hoursUntilMatch} Jam</strong>
-                <div style="font-size:11px;color:var(--ink-muted);">${b.refund.status === "COMPLETED" ? "Disetujui otomatis oleh sistem" : "Menunggu tinjauan APK Merchant"}</div>
+                <strong style="font-size:12.5px;">Verifikasi kebijakan H-${b.hoursUntilMatch} jam</strong>
+                <div style="font-size:11.5px;color:var(--ink-muted);">${b.refund.status === "COMPLETED" ? "Disetujui otomatis oleh sistem" : "Menunggu tinjauan APK Merchant"}</div>
               </div>
               ${
                 b.refund.status === "COMPLETED"
                   ? `
                 <div class="step-item">
-                  <strong style="font-size:12px;color:var(--ok-ink);">3. Dana Terkirim (${b.refund.ref})</strong>
-                  <div style="font-size:11px;color:var(--ink-muted);">Transfer diproses otomatis via Payment Gateway</div>
+                  <strong style="font-size:12.5px;color:var(--ok-ink);">Dana terkirim (${b.refund.ref})</strong>
+                  <div style="font-size:11.5px;color:var(--ink-muted);">Transfer diproses otomatis via Payment Gateway</div>
                 </div>
               `
                   : ""
@@ -667,9 +1018,9 @@
             : b.status === "CONFIRMED"
             ? `
           <div class="card">
-            <div class="card-title" style="margin-bottom:4px;">Pembatalan Jadwal</div>
-            <div style="font-size:12px;color:var(--ink-muted);margin-bottom:10px;">
-              Jadwal Anda masih H-${b.hoursUntilMatch} jam lagi. Kebijakan refund dihitung otomatis saat pengajuan.
+            <div class="card-title" style="margin-bottom:4px;">Perlu membatalkan jadwal?</div>
+            <div style="font-size:12px;color:var(--ink-muted);margin-bottom:12px;">
+              Jadwal Anda masih H-${b.hoursUntilMatch} jam lagi. Besaran refund dihitung otomatis saat pengajuan.
             </div>
             <button class="btn btn-outline-danger btn-block" id="btn-open-refund-form">Ajukan Pembatalan &amp; Refund</button>
           </div>
@@ -692,18 +1043,18 @@
       <header class="sub-header">
         <button class="back-btn" id="btn-back-ticket-detail" aria-label="Kembali">${icon("back")}</button>
         <div>
-          <div style="font-size:14.5px;font-weight:700;">Ajukan Pembatalan</div>
+          <div style="font-size:15px;font-weight:800;">Ajukan Pembatalan</div>
           <div style="font-size:11.5px;color:var(--ink-muted);">${b.id}</div>
         </div>
       </header>
       <div class="app-content pad-box">
-        <div class="card" style="background:${isFull ? "var(--ok-soft)" : "var(--warn-soft)"};border-color:${isFull ? "var(--ok-border)" : "var(--warn-border)"};">
-          <span class="badge ${isFull ? "b-ok" : "b-warn"}">Sisa Waktu: H-${b.hoursUntilMatch} Jam</span>
-          <div style="font-size:12.5px;margin-top:6px;">
+        <div class="card" style="background:${isFull ? "var(--ok-soft)" : "var(--warn-soft)"};border-color:${isFull ? "var(--ok-border)" : "var(--warn-border)"};box-shadow:none;">
+          <span class="badge ${isFull ? "b-ok" : "b-warn"}" style="background:var(--surface);">Sisa waktu: H-${b.hoursUntilMatch} jam</span>
+          <div style="font-size:12.5px;margin-top:8px;color:var(--ink-secondary);">
             ${
               isFull
-                ? `Pembatalan lebih dari 24 jam sebelum main disetujui otomatis sebesar 100% (${rp(baseAmount)}).`
-                : `Pembatalan 12–24 jam sebelum main mendapat pengembalian 50% (${rp(baseAmount)}) setelah dicek Mitra.`
+                ? `Pembatalan lebih dari 24 jam sebelum main disetujui otomatis sebesar <b>100% (${rp(baseAmount)})</b>.`
+                : `Pembatalan 12–24 jam sebelum main mendapat pengembalian <b>50% (${rp(baseAmount)})</b> setelah dicek Mitra.`
             }
           </div>
         </div>
@@ -711,25 +1062,31 @@
         <div class="card">
           <div class="card-title">Pilih Tujuan Pengembalian</div>
           <div class="pay-option ${state.refundMethod === "IN_APP" ? "active" : ""}" data-rmethod="IN_APP">
-            <div>
-              <div style="font-size:12.5px;font-weight:700;">Saldo Aplikasi (Instan)</div>
-              <div style="font-size:11px;color:var(--ink-muted);">Tanpa potongan biaya transfer bank</div>
-            </div>
-            <strong>${rp(baseAmount)}</strong>
+            <span style="display:flex;align-items:center;gap:12px;">
+              <span class="pay-radio"></span>
+              <span>
+                <span style="display:block;font-size:13px;font-weight:700;">Saldo Aplikasi (Instan)</span>
+                <span style="display:block;font-size:11.5px;color:var(--ink-muted);">Tanpa potongan biaya transfer</span>
+              </span>
+            </span>
+            <strong style="font-variant-numeric:tabular-nums;">${rp(baseAmount)}</strong>
           </div>
           <div class="pay-option ${state.refundMethod === "BANK" ? "active" : ""}" data-rmethod="BANK">
-            <div>
-              <div style="font-size:12.5px;font-weight:700;">Transfer Rekening Bank</div>
-              <div style="font-size:11px;color:var(--ink-muted);">${state.refundBank} (-Rp2.500)</div>
-            </div>
-            <strong>${rp(bankNet)}</strong>
+            <span style="display:flex;align-items:center;gap:12px;">
+              <span class="pay-radio"></span>
+              <span>
+                <span style="display:block;font-size:13px;font-weight:700;">Transfer Rekening Bank</span>
+                <span style="display:block;font-size:11.5px;color:var(--ink-muted);">${state.refundBank} (−Rp2.500)</span>
+              </span>
+            </span>
+            <strong style="font-variant-numeric:tabular-nums;">${rp(bankNet)}</strong>
           </div>
         </div>
 
         <div class="card">
           <div class="form-group" style="margin-bottom:0;">
             <label for="input-refund-reason">Alasan Pembatalan</label>
-            <textarea class="form-control" id="input-refund-reason" rows="2">${state.refundReason}</textarea>
+            <textarea class="form-control" id="input-refund-reason" rows="3">${state.refundReason}</textarea>
           </div>
         </div>
 
@@ -739,30 +1096,50 @@
   }
 
   function renderCustomerAccount() {
+    const played = state.bookings.filter((b) => b.status === "CONFIRMED").length;
+    const menu = [
+      { ic: "bank", t: "Rekening Tujuan Refund", s: "BCA •••• 8812" },
+      { ic: "ticket", t: "Riwayat Booking", s: `${state.bookings.length} transaksi` },
+      { ic: "shield", t: "Ketentuan Pembatalan", s: "Refund 100% jika batal H-24 jam" },
+      { ic: "help", t: "Pusat Bantuan", s: "Chat dengan tim support" }
+    ];
     return `
-      <header class="app-header">
-        <strong style="font-size:15.5px;">Akun</strong>
-      </header>
-      <div class="app-content pad-box">
-        <div class="card" style="display:flex;align-items:center;gap:12px;">
-          <div style="width:44px;height:44px;border-radius:50%;background:var(--accent-soft);color:var(--accent-ink);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:16px;">BS</div>
-          <div>
-            <div style="font-size:15px;font-weight:700;">Budi Santoso</div>
-            <div style="font-size:12px;color:var(--ink-muted);">budi.santoso@email.com • 0812-3456-8812</div>
+      <div class="app-content">
+        <section class="profile-hero">
+          <div style="display:flex;align-items:center;gap:14px;">
+            <span class="avatar">BS</span>
+            <div>
+              <div style="font-size:17px;font-weight:800;">Budi Santoso</div>
+              <div style="font-size:12px;color:rgba(255,255,255,.7);">budi.santoso@email.com</div>
+              <div style="font-size:12px;color:rgba(255,255,255,.7);">0812-3456-8812</div>
+            </div>
           </div>
+        </section>
+
+        <div class="wallet-card">
+          <div>
+            <div style="font-size:11.5px;color:var(--ink-muted);font-weight:600;">Saldo jaga.sport</div>
+            <div style="font-size:22px;font-weight:800;letter-spacing:-0.02em;font-variant-numeric:tabular-nums;">${rp(state.walletBalance)}</div>
+            <div style="font-size:11.5px;color:var(--ink-muted);">${played} jadwal main aktif</div>
+          </div>
+          <span class="btn btn-dark btn-sm">${icon("wallet")} Isi Saldo</span>
         </div>
 
-        <div class="card">
-          <div style="font-size:12px;color:var(--ink-muted);">Saldo Refund &amp; Booking</div>
-          <div style="font-size:22px;font-weight:800;margin:4px 0;">${rp(state.walletBalance)}</div>
-          <div style="font-size:11.5px;color:var(--ink-muted);">Dapat digunakan langsung untuk transaksi berikutnya.</div>
-        </div>
-
-        <div class="card">
-          <div style="font-size:13px;font-weight:700;margin-bottom:8px;">Pengaturan &amp; Bantuan</div>
-          <div style="font-size:12.5px;padding:9px 0;border-bottom:1px solid var(--border);">Rekening Tujuan Refund: <b>BCA 1234568812</b></div>
-          <div style="font-size:12.5px;padding:9px 0;border-bottom:1px solid var(--border);">Ketentuan Pembatalan H-24 Jam</div>
-          <div style="font-size:12.5px;padding:9px 0;">Pusat Bantuan Support</div>
+        <div style="padding:0 18px;">
+          <div class="menu-list">
+            ${menu
+              .map(
+                (m) => `
+              <div class="menu-item">
+                <span class="mi-ic">${icon(m.ic)}</span>
+                <span class="mi-text">${m.t}<small>${m.s}</small></span>
+                <span class="chev">${icon("chev")}</span>
+              </div>
+            `
+              )
+              .join("")}
+          </div>
+          <div class="credits">jaga.sport v1.0.0 (prototipe)</div>
         </div>
       </div>
     `;
@@ -787,18 +1164,10 @@
     const navHtml = showNav
       ? `
         <nav class="bottom-nav" aria-label="Navigasi APK Merchant">
-          <button class="nav-item ${state.merchantTab === "store" ? "active" : ""}" data-mtab="store">
-            ${icon("store")}<span>Toko</span>
-          </button>
-          <button class="nav-item ${state.merchantTab === "schedule" ? "active" : ""}" data-mtab="schedule">
-            ${icon("calendar")}<span>Jadwal</span>
-          </button>
-          <button class="nav-item ${state.merchantTab === "refunds" ? "active" : ""}" data-mtab="refunds">
-            ${icon("refund")}<span>Refund${pendingRef ? ` (${pendingRef})` : ""}</span>
-          </button>
-          <button class="nav-item ${state.merchantTab === "finance" ? "active" : ""}" data-mtab="finance">
-            ${icon("wallet")}<span>Keuangan</span>
-          </button>
+          ${navItem("data-mtab", "store", state.merchantTab === "store", "store", "Toko")}
+          ${navItem("data-mtab", "schedule", state.merchantTab === "schedule", "calendar", "Jadwal")}
+          ${navItem("data-mtab", "refunds", state.merchantTab === "refunds", "refund", `Refund${pendingRef ? ` (${pendingRef})` : ""}`)}
+          ${navItem("data-mtab", "finance", state.merchantTab === "finance", "wallet", "Keuangan")}
         </nav>
       `
       : "";
@@ -806,6 +1175,7 @@
     return `
       <div class="webview-stage">
         <main class="webview-shell">
+          ${statusBar("")}
           ${bodyHtml}
           ${navHtml}
         </main>
@@ -844,7 +1214,7 @@
             ${venue.name} &#9662;
           </button>
           <div style="font-size:11px;font-weight:600;color:${isOpen ? "var(--ok)" : "var(--danger)"};">
-            ${venue.sports.length} Jenis (${sportNames}) • ${isOpen ? "Buka" : "Tutup"}
+            ${venue.sports.length} Jenis (${sportNames}), ${isOpen ? "Buka" : "Tutup"}
           </div>
         </div>
         <button class="city-btn" data-msub="locations">${myVenues.length} Lokasi</button>
@@ -853,7 +1223,7 @@
         <div class="card">
           <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
             <strong style="font-size:13px;">Aktivitas Cabang Ini</strong>
-            <button class="sec-link" data-mtab="schedule">Lihat Jadwal &rarr;</button>
+            <button class="sec-link" data-mtab="schedule">Lihat jadwal</button>
           </div>
           <div class="merchant-stat-grid">
             <div class="merchant-stat-box">
@@ -862,10 +1232,10 @@
             <div class="merchant-stat-box">
               <strong style="color:var(--warn);">${st.hold}</strong><span>Hold Bayar</span>
             </div>
-            <div class="merchant-stat-box" style="background:var(--accent-soft);">
-              <strong style="color:var(--accent);">${st.refundPending}</strong><span style="color:var(--accent-ink);">Minta Batal</span>
+            <div class="merchant-stat-box">
+              <strong style="color:var(--danger);">${st.refundPending}</strong><span style="color:var(--danger-ink);">Minta Batal</span>
             </div>
-            <div class="merchant-stat-box" style="background:var(--ok-soft);">
+            <div class="merchant-stat-box">
               <strong style="color:var(--ok-ink);">${st.walkin}</strong><span style="color:var(--ok-ink);">Walk-In</span>
             </div>
           </div>
@@ -880,35 +1250,35 @@
           <button class="btn btn-primary btn-sm" id="btn-m-withdraw-quick">Tarik Dana</button>
         </div>
 
-        <div class="card">
+        <section>
           <div class="card-title">Menu Kelola Venue</div>
           <div class="merchant-menu-grid">
             <button class="merchant-menu-tile" data-msub="locations">
-              <span class="merchant-tile-icon" style="background:var(--accent-soft);color:var(--accent-ink);">${icon("layers")}</span>
+              <span class="merchant-tile-icon" style="color:var(--accent-ink);">${icon("layers")}</span>
               <span>Lokasi &amp; Jenis</span>
             </button>
             <button class="merchant-menu-tile" data-mtab="schedule">
-              <span class="merchant-tile-icon" style="background:var(--ok-soft);color:var(--ok-ink);">${icon("ban")}</span>
+              <span class="merchant-tile-icon" style="color:var(--ok-ink);">${icon("ban")}</span>
               <span>Blokir Walk-In</span>
             </button>
             <button class="merchant-menu-tile" data-msub="checkin">
-              <span class="merchant-tile-icon" style="background:var(--info-soft);color:var(--info-ink);">${icon("qr")}</span>
+              <span class="merchant-tile-icon" style="color:var(--info-ink);">${icon("qr")}</span>
               <span>Scan Check-in</span>
             </button>
             <button class="merchant-menu-tile" data-msub="pricing">
-              <span class="merchant-tile-icon" style="background:var(--warn-soft);color:var(--warn-ink);">${icon("wallet")}</span>
+              <span class="merchant-tile-icon" style="color:var(--warn-ink);">${icon("wallet")}</span>
               <span>Harga Sibuk</span>
             </button>
             <button class="merchant-menu-tile" data-mtab="refunds">
-              <span class="merchant-tile-icon" style="background:var(--accent-soft);color:var(--accent-ink);">${icon("refund")}</span>
+              <span class="merchant-tile-icon" style="color:var(--accent-ink);">${icon("refund")}</span>
               <span>Cek Refund (${st.refundPending})</span>
             </button>
             <button class="merchant-menu-tile" id="btn-m-emergency">
-              <span class="merchant-tile-icon" style="background:var(--danger-soft);color:var(--danger-ink);">${icon("alert")}</span>
+              <span class="merchant-tile-icon" style="color:var(--danger-ink);">${icon("alert")}</span>
               <span>Tutup Darurat</span>
             </button>
           </div>
-        </div>
+        </section>
       </div>
     `;
   }
@@ -935,12 +1305,12 @@
               <strong style="font-size:13.5px;">${idx + 1}. ${v.name}</strong>
               <span class="badge b-ok">Aktif</span>
             </div>
-            <div style="font-size:11.5px;color:var(--ink-muted);margin-bottom:8px;">${v.city} • ${v.sports.length} Jenis Olahraga</div>
+            <div style="font-size:11.5px;color:var(--ink-muted);margin-bottom:8px;">${v.city}, ${v.sports.length} Jenis Olahraga</div>
             ${v.sports
               .map((s) => {
                 const cs = v.courts.filter((c) => c.sport === s);
                 return `
-                  <div style="background:var(--bg-canvas);border-radius:var(--radius-sm);padding:8px 10px;margin-bottom:6px;display:flex;justify-content:space-between;align-items:center;gap:8px;">
+                  <div style="border-top:1px solid var(--border);padding:8px 0;display:flex;justify-content:space-between;align-items:center;gap:8px;">
                     <div>
                       <strong style="font-size:12px;">${D.sportLabels[s]}</strong>
                       <div style="font-size:11px;color:var(--ink-secondary);">${cs.map((c) => c.name).join(", ")}</div>
@@ -1016,11 +1386,11 @@
           .map((tpl) => {
             const info = getSlotInfo(court.id, state.merchantDateId, tpl.time);
             const price = getSlotPrice(court, state.merchantDateId, tpl.mult);
-            let sub = `${rp(price)} • ${tpl.tier} (Kosong)`;
+            let sub = `${rp(price)}, ${tpl.tier} (Kosong)`;
             let actionHtml = `<button class="btn btn-outline btn-sm" data-m-block="${tpl.time}">Blokir Walk-In</button>`;
 
             if (info.status === "walkin") {
-              sub = `${info.by} • 0% komisi`;
+              sub = `${info.by}, 0% komisi`;
               actionHtml = `<button class="btn btn-outline btn-sm" data-m-unblock="${tpl.time}">Buka Slot</button>`;
             } else if (info.status === "booked") {
               sub = `${info.by}`;
@@ -1060,7 +1430,7 @@
               <strong style="font-size:13px;">${r.customer} (#${r.id})</strong>
               <span class="badge ${r.status === "APPROVED" ? "b-ok" : r.status === "REJECTED" ? "b-danger" : "b-warn"}">${r.status}</span>
             </div>
-            <div style="font-size:12px;color:var(--ink-muted);margin-bottom:6px;">${r.venueName || "Kemang Sport Hub"} • ${r.court}<br/>${r.schedule} (H-${r.hoursBefore} jam)</div>
+            <div style="font-size:12px;color:var(--ink-muted);margin-bottom:6px;">${r.venueName || "Kemang Sport Hub"}, ${r.court}<br/>${r.schedule} (H-${r.hoursBefore} jam)</div>
             <div style="font-size:12px;margin-bottom:10px;">
               Hak Refund: <b>${r.refundPercent}% (${rp(r.refundAmount)})</b><br/>
               Alasan: "${r.reason}"
@@ -1164,7 +1534,7 @@
       </header>
       <div class="app-content pad-box">
         <div class="card" style="text-align:center;">
-          <div class="qr-box"><div class="qr-pattern"></div></div>
+          ${qrBox("scan-merchant")}
           <div style="font-size:12px;color:var(--ink-muted);">Arahkan kamera ke Tiket QR penyewa di APK Customer</div>
         </div>
         <div class="card">
@@ -1176,7 +1546,7 @@
                 <div style="display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid var(--border);">
                   <div>
                     <div style="font-size:12.5px;font-weight:700;">${b.id}</div>
-                    <div style="font-size:11px;color:var(--ink-muted);">${b.venueName} • ${b.courtName} • ${b.slots.join(", ")}</div>
+                    <div style="font-size:11px;color:var(--ink-muted);">${b.venueName}, ${b.courtName}, ${b.slots.join(", ")}</div>
                   </div>
                   ${
                     done
@@ -1204,8 +1574,8 @@
         <div class="web-shell">
           <aside class="web-sidebar">
             <div class="web-sb-head">
-              <div style="font-size:15px;font-weight:800;color:var(--ink);">jaga<span style="color:var(--accent);">.sport</span> HQ</div>
-              <div style="font-size:11.5px;color:var(--ink-muted);">Web Support &amp; Superadmin</div>
+              <div class="web-sb-title">jaga<span>.sport</span> HQ</div>
+              <div class="web-sb-sub">Web Support &amp; Superadmin</div>
             </div>
             <button class="web-sb-btn ${state.superTab === "monitor" ? "active" : ""}" data-stab="monitor">
               <span style="display:inline-flex;align-items:center;gap:8px;">${icon("activity")} Monitor Transaksi &amp; PG</span>
@@ -1279,7 +1649,7 @@
                         (m) => `
                       <tr>
                         <td><b>${m.name}</b></td>
-                        <td>${m.city} • ${m.sport}</td>
+                        <td>${m.city}, ${m.sport}</td>
                         <td>${m.bank}</td>
                         <td><span class="badge ${m.status === "VERIFIED" ? "b-ok" : "b-warn"}">${m.status}</span></td>
                         <td>
@@ -1308,17 +1678,17 @@
                 ${state.disputes
                   .map(
                     (d) => `
-                  <div style="border:1px solid var(--border);border-radius:var(--radius-md);padding:14px;">
+                  <div>
                     <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
-                      <strong style="font-size:14px;">#${d.id} • ${d.venue} (${rp(d.amount)})</strong>
+                      <strong style="font-size:14px;">#${d.id}, ${d.venue} (${rp(d.amount)})</strong>
                       <span class="badge ${d.status === "OPEN" ? "b-danger" : "b-ok"}">${d.status}</span>
                     </div>
-                    <div style="font-size:12px;color:var(--ink-muted);margin-bottom:10px;">Penyewa: ${d.customer} • ${d.schedule}</div>
+                    <div style="font-size:12px;color:var(--ink-muted);margin-bottom:10px;">Penyewa: ${d.customer}, ${d.schedule}</div>
                     <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px;">
-                      <div style="background:var(--bg-canvas);border:1px solid var(--border);border-radius:var(--radius-sm);padding:10px;font-size:12px;">
+                      <div style="border-left:2px solid var(--border-strong);padding:4px 12px;font-size:12.5px;">
                         <b>Klaim APK Customer:</b><br/>"${d.customerNote}"
                       </div>
-                      <div style="background:var(--bg-canvas);border:1px solid var(--border);border-radius:var(--radius-sm);padding:10px;font-size:12px;">
+                      <div style="border-left:2px solid var(--border-strong);padding:4px 12px;font-size:12.5px;">
                         <b>Tanggapan APK Merchant:</b><br/>"${d.merchantNote}"
                       </div>
                     </div>
@@ -1502,8 +1872,13 @@
     else if (state.role === "merchant") view += renderMerchantApk();
     else view += renderSuperadminWeb();
     view += renderModal();
+    if (state.mapInstance) {
+      state.mapInstance.remove();
+      state.mapInstance = null;
+    }
     app.innerHTML = view;
     bindEvents();
+    mountMap();
   }
 
   function bindEvents() {
@@ -1589,15 +1964,91 @@
         const firstCourt = v.courts.find((c) => c.sport === state.selectedVenueSport) || v.courts[0];
         state.selectedCourtId = firstCourt.id;
         state.selectedSlots = [];
+        state.detailFrom = state.customerSubpage === "map" ? "map" : null;
+        if (state.detailFrom) state.mapFocus = v.id;
         state.customerSubpage = "detail";
         render();
       };
     });
 
+    document.querySelectorAll("[data-open-map]").forEach((el) => {
+      el.onclick = () => {
+        if (el.dataset.mapCat) state.selectedCategory = el.dataset.mapCat;
+        state.customerSubpage = "map";
+        state.mapView = null;
+        state.mapSelectedVenueId = null;
+        render();
+      };
+    });
+
+    const mapBack = document.getElementById("btn-map-back");
+    if (mapBack) {
+      mapBack.onclick = () => {
+        state.customerSubpage = null;
+        render();
+      };
+    }
+
+    const mapLocate = document.getElementById("btn-map-locate");
+    if (mapLocate) {
+      mapLocate.onclick = () => {
+        if (state.mapInstance) state.mapInstance.setView([D.userLocation.lat, D.userLocation.lng], 14);
+      };
+    }
+
+    document.querySelectorAll("[data-map-pick]").forEach((el) => {
+      el.onclick = (e) => {
+        if (e.target.closest("[data-open-venue]")) return;
+        state.mapSelectedVenueId = el.dataset.mapPick;
+        state.mapFocus = el.dataset.mapPick;
+        render();
+      };
+    });
+
+    const welcomeStart = document.getElementById("btn-welcome-start");
+    if (welcomeStart) {
+      welcomeStart.onclick = () => {
+        state.customerSubpage = null;
+        state.customerTab = "home";
+        render();
+      };
+    }
+
+    document.querySelectorAll("[data-pin-court]").forEach((el) => {
+      el.onclick = () => {
+        if (state.selectedCourtId !== el.dataset.pinCourt) state.selectedSlots = [];
+        state.selectedCourtId = el.dataset.pinCourt;
+        render();
+      };
+    });
+
+    document.querySelectorAll("[data-court-step]").forEach((el) => {
+      el.onclick = () => {
+        const v = state.venues.find((x) => x.id === state.selectedVenueId);
+        const i = v.courts.findIndex((c) => c.id === state.selectedCourtId);
+        const n = v.courts.length;
+        state.selectedCourtId = v.courts[(i + Number(el.dataset.courtStep) + n) % n].id;
+        state.selectedSlots = [];
+        render();
+      };
+    });
+
+    const favBtn = document.getElementById("btn-fav");
+    if (favBtn) {
+      favBtn.onclick = () => {
+        const id = state.selectedVenueId;
+        const had = state.favorites.includes(id);
+        state.favorites = had ? state.favorites.filter((x) => x !== id) : state.favorites.concat(id);
+        showToast(had ? "Dihapus dari favorit" : "Disimpan ke favorit");
+        render();
+      };
+    }
+
     const backHome = document.getElementById("btn-back-home");
     if (backHome) {
       backHome.onclick = () => {
-        state.customerSubpage = null;
+        state.customerSubpage = state.detailFrom || null;
+        state.detailFrom = null;
         state.selectedSlots = [];
         render();
       };
@@ -1782,7 +2233,7 @@
             customer: "Budi Santoso",
             venueName: b.venueName,
             court: b.courtName,
-            schedule: `${b.dateLabel} • ${b.slots.join(", ")}`,
+            schedule: `${b.dateLabel}, ${b.slots.join(", ")}`,
             hoursBefore: b.hoursUntilMatch,
             paidAmount: b.price,
             refundPercent: pct,
@@ -1896,10 +2347,11 @@
         const sport = document.getElementById("new-venue-sport").value;
         const img =
           sport === "PADEL"
-            ? "assets/images/venue-padel.png"
+            ? "assets/images/venue-kemang.jpg"
             : sport === "FUTSAL"
-            ? "assets/images/venue-futsal.png"
-            : "assets/images/venue-minisoccer.png";
+            ? "assets/images/venue-pancoran.jpg"
+            : "assets/images/venue-tarantula.jpg";
+        const centre = D.cityCenters[city] || [D.userLocation.lat, D.userLocation.lng];
         const newId = "v" + Date.now();
         state.venues.push({
           id: newId,
@@ -1908,7 +2360,8 @@
           sports: [sport],
           city,
           address: `Lokasi Cabang Baru, ${city}`,
-          distance: "2.0 km",
+          lat: centre[0] + 0.01,
+          lng: centre[1] - 0.008,
           rating: "5.0",
           reviews: 1,
           image: img,
