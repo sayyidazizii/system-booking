@@ -1,5 +1,24 @@
 (function () {
   const D = window.MOCK_DATA;
+  const APP_MODE = window.APP_MODE || null; // 'customer' | 'merchant' | 'superadmin' | null
+  const APP_BASE = window.APP_BASE || "";
+  const STORAGE_KEY = "jagasport_demo_v2";
+
+  function asset(p) {
+    if (!p) return "";
+    if (p.startsWith("http") || p.startsWith("/") || p.startsWith("./")) return p;
+    return APP_BASE + p;
+  }
+
+  function getInitialRole() {
+    if (APP_MODE) return APP_MODE;
+    try {
+      const q = new URLSearchParams(window.location.search).get("role");
+      if (q === "mitra" || q === "merchant") return "merchant";
+      if (q === "admin" || q === "superadmin") return "superadmin";
+    } catch (_) {}
+    return "customer";
+  }
 
   const ICONS = {
     home: '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V9.5"/></svg>',
@@ -39,7 +58,7 @@
   }
 
   const state = {
-    role: "customer",
+    role: getInitialRole(),
     customerStage: "splash", // 'splash' | 'auth' | 'app'
     authMode: "signin", // 'signin' | 'signup'
     authShowPass: false,
@@ -107,6 +126,62 @@
 
   let splashTimer = null;
   let promoAutoTimer = null;
+
+  function loadSharedState() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return;
+      const saved = JSON.parse(raw);
+      const keys = [
+        "userName", "userEmail", "userPhone", "customerStage",
+        "pinnedVenueIds", "claimedPromos", "selectedPromoId",
+        "walletBalance", "slotState", "bookings", "venues",
+        "merchantWalletAvailable", "merchantWalletEscrow",
+        "merchantWalkinRevenue", "merchantRefunds", "merchantCheckedInCodes",
+        "merchantVenueOpenMap", "disputes", "commissions", "kycMerchants"
+      ];
+      keys.forEach((k) => {
+        if (saved[k] !== undefined) state[k] = saved[k];
+      });
+    } catch (_) {}
+  }
+
+  function saveSharedState() {
+    try {
+      const payload = {
+        userName: state.userName,
+        userEmail: state.userEmail,
+        userPhone: state.userPhone,
+        customerStage: state.customerStage,
+        pinnedVenueIds: state.pinnedVenueIds,
+        claimedPromos: state.claimedPromos,
+        selectedPromoId: state.selectedPromoId,
+        walletBalance: state.walletBalance,
+        slotState: state.slotState,
+        bookings: state.bookings,
+        venues: state.venues,
+        merchantWalletAvailable: state.merchantWalletAvailable,
+        merchantWalletEscrow: state.merchantWalletEscrow,
+        merchantWalkinRevenue: state.merchantWalkinRevenue,
+        merchantRefunds: state.merchantRefunds,
+        merchantCheckedInCodes: state.merchantCheckedInCodes,
+        merchantVenueOpenMap: state.merchantVenueOpenMap,
+        disputes: state.disputes,
+        commissions: state.commissions,
+        kycMerchants: state.kycMerchants
+      };
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
+    } catch (_) {}
+  }
+
+  loadSharedState();
+
+  window.addEventListener("storage", (e) => {
+    if (e.key === STORAGE_KEY) {
+      loadSharedState();
+      render(true);
+    }
+  });
 
   function rp(num) {
     return "Rp" + Number(num || 0).toLocaleString("id-ID");
@@ -263,10 +338,11 @@
   }
 
   function renderTopBar() {
+    if (APP_MODE) return "";
     return `
       <div class="demo-bar">
         <div class="demo-brand">
-          <img src="assets/logo-sportbook.svg" alt="jaga.sport" style="height:22px;" />
+          <img src="${asset("assets/logo-sportbook.svg")}" alt="jaga.sport" style="height:22px;" />
           <span class="badge b-ok">JagaSport • Live Prototype</span>
         </div>
         <div class="role-switch" role="tablist" aria-label="Pilih Platform Role">
@@ -296,16 +372,17 @@
   // 1. APK CUSTOMER (MOBILE — REFERENCE MATCH + WORKING FLOWS)
   // =========================================================================
   function renderCustomerWebview() {
+    const stageCls = APP_MODE ? "webview-stage standalone" : "webview-stage";
     if (state.customerStage === "splash") {
       return `
-        <div class="webview-stage">
+        <div class="${stageCls}">
           <main class="webview-shell">${renderCustomerSplash()}</main>
         </div>
       `;
     }
     if (state.customerStage === "auth") {
       return `
-        <div class="webview-stage">
+        <div class="${stageCls}">
           <main class="webview-shell">${renderCustomerAuth()}</main>
         </div>
       `;
@@ -349,7 +426,7 @@
       : "";
 
     return `
-      <div class="webview-stage">
+      <div class="${stageCls}">
         <main class="webview-shell">
           ${bodyHtml}
           ${bottomNavHtml}
@@ -485,7 +562,7 @@
           .map(
             (c) => `
           <button class="cat-pill ${state.selectedCategory === c.id ? "active" : ""}" data-cat="${c.id}">
-            <img src="${c.icon}" alt="" />
+            <img src="${asset(c.icon)}" alt="" />
             <span>${c.label}</span>
           </button>
         `
@@ -503,7 +580,7 @@
     return `
       <article class="spot-card" data-open-venue="${v.id}">
         <div class="spot-thumb">
-          <img src="${v.image}" alt="${v.name}" />
+          <img src="${asset(v.image)}" alt="${v.name}" />
         </div>
         <div class="spot-info">
           <div class="spot-top">
@@ -546,7 +623,7 @@
               ${unreadCount > 0 ? `<span class="bell-dot"></span>` : ""}
             </button>
             <button class="avatar-btn" data-ctab="account" aria-label="Profil">
-              <img src="assets/images/avatar-user.jpg" alt="${state.userName}" />
+              <img src="${asset("assets/images/avatar-user.jpg")}" alt="${state.userName}" />
             </button>
           </div>
         </div>
@@ -588,19 +665,19 @@
         <div class="sport-menu-grid">
           <button class="sport-menu-tile" data-home-sport="PADEL">
             <div class="sport-tile-icon" style="background:#E0F2FE;">
-              <img src="assets/icons/padel.svg" alt="Padel" />
+              <img src="${asset("assets/icons/padel.svg")}" alt="Padel" />
             </div>
             <span>Padel</span>
           </button>
           <button class="sport-menu-tile" data-home-sport="MINI_SOCCER">
             <div class="sport-tile-icon" style="background:#DCFCE7;">
-              <img src="assets/icons/minisoccer.svg" alt="Mini Soccer" />
+              <img src="${asset("assets/icons/minisoccer.svg")}" alt="Mini Soccer" />
             </div>
             <span>Mini Soccer</span>
           </button>
           <button class="sport-menu-tile" data-home-sport="FUTSAL">
             <div class="sport-tile-icon" style="background:#CCFBF1;">
-              <img src="assets/icons/futsal.svg" alt="Futsal" />
+              <img src="${asset("assets/icons/futsal.svg")}" alt="Futsal" />
             </div>
             <span>Futsal</span>
           </button>
@@ -613,21 +690,21 @@
         </div>
 
         <!-- Spots near you (Di atas Promo Pilihan) -->
-        <div class="sec-head" style="padding-top:6px;">
+        <div class="sec-head" style="padding-top:4px;padding-bottom:6px;">
           <h2>Spots near you</h2>
           <button class="sec-link" data-ctab="venues">View all →</button>
         </div>
 
-        <div class="venue-list" style="gap:10px;margin-bottom:14px;">
+        <div class="venue-list" style="gap:8px;margin-bottom:10px;">
           ${
             filtered.length === 0
               ? `<div class="card" style="text-align:center;color:var(--ink-muted);">Tidak ada venue cocok. <button class="sec-link" id="btn-reset-filter">Reset Filter</button></div>`
-              : filtered.slice(0, 3).map((v) => renderSpotCard(v)).join("")
+              : filtered.slice(0, 2).map((v) => renderSpotCard(v)).join("")
           }
         </div>
 
         <!-- Promo Pilihan Slider (Di bawah Spots near you) -->
-        <div class="sec-head">
+        <div class="sec-head" style="padding-bottom:6px;">
           <h2>Promo Pilihan</h2>
           <button class="sec-link" id="btn-open-vouchers">Voucher (${state.claimedPromos.length}) →</button>
         </div>
@@ -738,7 +815,7 @@
             ${unreadCount > 0 ? `<span class="bell-dot" style="border-color:#fff;"></span>` : ""}
           </button>
           <button class="avatar-btn" data-ctab="account" style="border-color:var(--border);">
-            <img src="assets/images/avatar-user.jpg" alt="${state.userName}" />
+            <img src="${asset("assets/images/avatar-user.jpg")}" alt="${state.userName}" />
           </button>
         </div>
       </header>
@@ -769,7 +846,7 @@
                 (v) => `
               <div class="pin-grid-card" data-open-venue="${v.id}">
                 <div class="pin-photo-wrap">
-                  <img src="${v.image}" alt="${v.name}" />
+                  <img src="${asset(v.image)}" alt="${v.name}" />
                   <button type="button" class="pin-unpin-btn" data-toggle-pin="${v.id}" aria-label="Hapus dari Play Pins">
                     ${icon("bookmarkFill")}
                   </button>
@@ -865,7 +942,7 @@
           <div class="maps-preview-sheet">
             <div style="display:flex;gap:10px;align-items:center;">
               <div class="spot-thumb" style="width:94px;height:82px;cursor:pointer;" data-open-venue="${activeVenue.id}">
-                <img src="${activeVenue.image}" alt="${activeVenue.name}" />
+                <img src="${asset(activeVenue.image)}" alt="${activeVenue.name}" />
               </div>
               <div style="flex:1;min-width:0;">
                 <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
@@ -921,7 +998,7 @@
         </button>
       </header>
       <div class="app-content" style="padding-bottom:92px;">
-        <img src="${venue.image}" alt="${venue.name}" style="width:100%;height:170px;object-fit:cover;display:block;" />
+        <img src="${asset(venue.image)}" alt="${venue.name}" style="width:100%;height:170px;object-fit:cover;display:block;" />
         <div class="pad-box">
           <div class="card">
             <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;flex-wrap:wrap;gap:6px;">
@@ -1324,7 +1401,7 @@
       <div class="app-content pad-box">
         <div class="card" style="display:flex;align-items:center;gap:12px;">
           <div style="width:52px;height:52px;border-radius:50%;overflow:hidden;flex-shrink:0;border:2px solid var(--accent-border);">
-            <img src="assets/images/avatar-user.jpg" alt="${state.userName}" style="width:100%;height:100%;object-fit:cover;" />
+            <img src="${asset("assets/images/avatar-user.jpg")}" alt="${state.userName}" style="width:100%;height:100%;object-fit:cover;" />
           </div>
           <div style="min-width:0;flex:1;">
             <div style="font-size:15.5px;font-weight:700;">${state.userName}</div>
@@ -1397,8 +1474,9 @@
       `
       : "";
 
+    const mStageCls = APP_MODE ? "webview-stage standalone" : "webview-stage";
     return `
-      <div class="webview-stage">
+      <div class="${mStageCls}">
         <main class="webview-shell">
           ${bodyHtml}
           ${navHtml}
@@ -2274,7 +2352,8 @@
     }
   }
 
-  function render() {
+  function render(skipSave) {
+    if (!skipSave) saveSharedState();
     const app = document.getElementById("app");
     let view = renderTopBar();
     if (state.role === "customer") view += renderCustomerWebview();

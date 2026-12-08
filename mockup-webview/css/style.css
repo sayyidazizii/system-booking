@@ -156,19 +156,29 @@ select {
   padding: 20px 12px 28px;
 }
 
+.webview-stage.standalone {
+  min-height: 100vh;
+  align-items: center;
+  padding: 16px 12px;
+}
+
 .webview-shell {
   width: 100%;
-  max-width: 420px;
-  height: min(810px, calc(100vh - 96px));
+  max-width: 396px;
+  height: min(844px, calc(100vh - 96px));
   min-height: 620px;
   background-color: var(--bg-canvas);
-  border-radius: var(--radius-phone);
-  border: 8px solid var(--dark-bar);
+  border-radius: 34px;
+  border: 6px solid #1F2937;
   box-shadow: var(--shadow-frame);
   overflow: hidden;
   display: flex;
   flex-direction: column;
   position: relative;
+}
+
+.webview-stage.standalone .webview-shell {
+  height: min(844px, calc(100vh - 32px));
 }
 
 /* Sticky App Top Bar */
@@ -208,7 +218,7 @@ select {
 .app-content {
   flex: 1;
   overflow-y: auto;
-  padding-bottom: 84px;
+  padding-bottom: 76px;
 }
 
 /* Clean Horizontal Promo Strip */
@@ -1117,12 +1127,15 @@ select {
     flex-direction: column;
     overflow: hidden;
   }
-  .webview-stage {
+  .webview-stage,
+  .webview-stage.standalone {
     padding: 0;
     flex: 1;
     min-height: 0;
+    align-items: stretch;
   }
-  .webview-shell {
+  .webview-shell,
+  .webview-stage.standalone .webview-shell {
     max-width: 100%;
     border: none;
     border-radius: 0;
@@ -1401,7 +1414,7 @@ select {
 /* Green Curved Home Header */
 .green-home-header {
   background-color: var(--accent);
-  padding: 6px 16px 15px;
+  padding: 4px 16px 13px;
   border-radius: 0 0 20px 20px;
   color: var(--white);
   flex-shrink: 0;
@@ -1412,7 +1425,7 @@ select {
   justify-content: space-between;
   align-items: center;
   gap: 10px;
-  margin-bottom: 11px;
+  margin-bottom: 10px;
 }
 
 .loc-trigger {
@@ -1541,7 +1554,7 @@ select {
 
 /* Tiket.com Style Booking Time Bar */
 .booking-time-wrap {
-  padding: 12px 16px 6px;
+  padding: 10px 16px 4px;
 }
 
 .booking-time-bar {
@@ -1610,7 +1623,7 @@ select {
 
 /* 4-Item Sport + Maps Menu Strip */
 .sport-menu-grid {
-  padding: 6px 16px 8px;
+  padding: 4px 16px 6px;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 8px;
@@ -1656,10 +1669,10 @@ select {
 .spot-card {
   background-color: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 14px;
-  padding: 9px;
+  border-radius: 13px;
+  padding: 8px;
   display: flex;
-  gap: 11px;
+  gap: 10px;
   align-items: center;
   box-shadow: var(--shadow-subtle);
   cursor: pointer;
@@ -1671,9 +1684,9 @@ select {
 }
 
 .spot-thumb {
-  width: 102px;
-  height: 78px;
-  border-radius: 10px;
+  width: 96px;
+  height: 70px;
+  border-radius: 9px;
   overflow: hidden;
   flex-shrink: 0;
   background-color: var(--surface-subtle);
@@ -1778,12 +1791,12 @@ select {
   flex: 0 0 80%;
   scroll-snap-align: start;
   border-radius: 14px;
-  padding: 12px 14px;
+  padding: 11px 14px;
   color: var(--white);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  min-height: 116px;
+  min-height: 108px;
   position: relative;
   overflow: hidden;
   cursor: pointer;

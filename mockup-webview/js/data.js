@@ -129,7 +129,7 @@ window.MOCK_DATA = {
       city: "Bandung",
       address: "Jl. Soekarno Hatta No. 412, Bandung",
       shortAddress: "Soekarno Hatta, Bandung",
-      distance: "1.2 km",
+      distance: "4.2 km",
       rating: "4.8",
       reviews: 97,
       mapX: 78,
