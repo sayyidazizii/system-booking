@@ -2,18 +2,31 @@
   const D = window.MOCK_DATA;
 
   const ICONS = {
-    home: '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V9.5"/></svg>',
-    search: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7.5"/><path d="m20 20-3.5-3.5"/></svg>',
+    home: '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V9.5"/></svg>',
+    homeFill: '<svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1V10.5Z"/></svg>',
+    venue: '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M12 5v14M3 9.5h3v5H3M21 9.5h-3v5h3"/><circle cx="12" cy="12" r="2.2"/></svg>',
+    search: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7.5"/><path d="m20 20-3.5-3.5"/></svg>',
     ticket: '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2a2 2 0 0 0 0-4V9Z"/><path d="M13 7v10"/></svg>',
+    bookmark: '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1Z"/></svg>',
+    bookmarkFill: '<svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1Z"/></svg>',
     user: '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20a8 8 0 0 1 16 0"/></svg>',
     store: '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9 5 4h14l2 5"/><path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>',
     layers: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 4.5-9 4.5-9-4.5L12 3Z"/><path d="m3 12 9 4.5 9-4.5"/><path d="m3 16.5 9 4.5 9-4.5"/></svg>',
     qr: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM19 14v5h-5"/></svg>',
     alert: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5h.01"/></svg>',
     pin: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5a7 7 0 1 0-14 0C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>',
-    star: '<svg width="13" height="13" viewBox="0 0 24 24" fill="#F59E0B" stroke="#F59E0B" stroke-width="1.5"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>',
+    navArrow: '<svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M21 3 3 10.53l7.5 2.97L13.47 21 21 3Z"/></svg>',
+    bell: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>',
+    sliders: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M14 4v4M10 10v4M16 16v4"/></svg>',
+    clock: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+    map: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2E7D32" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/></svg>',
+    mail: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>',
+    lock: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 1 1 8 0v4"/></svg>',
+    eye: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>',
+    eyeOff: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 3 18 18"/><path d="M10.6 10.6a2 2 0 0 0 2.8 2.8"/><path d="M9.9 5.1A10.7 10.7 0 0 1 12 5c6.5 0 10 7 10 7a16.8 16.8 0 0 1-3.3 4.3"/><path d="M6.6 6.6A17.2 17.2 0 0 0 2 12s3.5 7 10 7a9.7 9.7 0 0 0 5.4-1.6"/></svg>',
+    star: '<svg width="12" height="12" viewBox="0 0 24 24" fill="#F59E0B" stroke="#F59E0B" stroke-width="1.5"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>',
     back: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>',
-    calendar: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>',
+    calendar: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>',
     ban: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m5.6 5.6 12.8 12.8"/></svg>',
     wallet: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M16 12h5"/></svg>',
     refund: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>',
@@ -27,11 +40,30 @@
 
   const state = {
     role: "customer",
-    customerTab: "home",
-    customerSubpage: null,
+    customerStage: "splash", // 'splash' | 'auth' | 'app'
+    authMode: "signin", // 'signin' | 'signup'
+    authShowPass: false,
+    userName: "Budi Santoso",
+    userEmail: "budi.santoso@email.com",
+    userPhone: "0812-3456-8812",
+    customerTab: "home", // 'venues' | 'tickets' | 'home' | 'playpins' | 'account'
+    customerSubpage: null, // null | 'maps' | 'detail' | 'checkout' | 'ticket_detail' | 'refund_form'
     selectedCategory: "ALL",
     selectedCity: "Semua Kota",
     searchQuery: "",
+    venueSort: "nearest", // 'nearest' | 'cheapest' | 'rating'
+    preferredSlotTime: "18:00 - 19:00",
+    preferredDuration: 2,
+    pinnedVenueIds: JSON.parse(JSON.stringify(D.defaultPinnedIds || ["v1", "v2", "v3", "v4"])),
+    claimedPromos: [],
+    selectedPromoId: null,
+    promoSlideIndex: 0,
+    notifications: JSON.parse(JSON.stringify(D.notifications || [])),
+    mapZoom: 1.0,
+    mapPanX: 0,
+    mapPanY: 0,
+    mapSelectedVenueId: "v1",
+    ticketFilter: "active", // 'active' | 'history'
     venues: JSON.parse(JSON.stringify(D.venues)),
     selectedVenueId: "v1",
     selectedVenueSport: "PADEL",
@@ -52,8 +84,8 @@
 
     // Merchant APK (Multi-Lokasi & Multi-Olahraga)
     merchantId: "m1",
-    merchantTab: "store", // 'store' | 'schedule' | 'refunds' | 'finance'
-    merchantSubpage: null, // null | 'locations' | 'pricing' | 'checkin'
+    merchantTab: "store",
+    merchantSubpage: null,
     merchantVenueId: "v1",
     merchantSport: "PADEL",
     merchantCourtId: "c1",
@@ -72,6 +104,9 @@
     kycMerchants: JSON.parse(JSON.stringify(D.kycMerchants)),
     modal: null
   };
+
+  let splashTimer = null;
+  let promoAutoTimer = null;
 
   function rp(num) {
     return "Rp" + Number(num || 0).toLocaleString("id-ID");
@@ -112,6 +147,40 @@
         : venue.courts;
     const list = relevantCourts.length ? relevantCourts : venue.courts;
     return Math.min(...list.map((c) => c.basePrice));
+  }
+
+  function countVenueAvailableSlots(venue, dateId, sportFilter, targetTime) {
+    const courts =
+      sportFilter && sportFilter !== "ALL"
+        ? venue.courts.filter((c) => c.sport === sportFilter)
+        : venue.courts;
+    let count = 0;
+    courts.forEach((c) => {
+      if (targetTime) {
+        if (getSlotInfo(c.id, dateId, targetTime).status === "available") count++;
+      } else {
+        D.slotTemplates.forEach((tpl) => {
+          if (getSlotInfo(c.id, dateId, tpl.time).status === "available") count++;
+        });
+      }
+    });
+    return count;
+  }
+
+  function getSelectedDateObj() {
+    return D.dates.find((d) => d.id === state.selectedDateId) || D.dates[1];
+  }
+
+  function formatTimeRangeLabel() {
+    const startHour = Number(state.preferredSlotTime.split(":")[0] || 18);
+    const endHour = Math.min(22, startHour + Number(state.preferredDuration || 1));
+    return `${String(startHour).padStart(2, "0")}:00 - ${String(endHour).padStart(2, "0")}:00`;
+  }
+
+  function getActivePromoDiscount() {
+    if (!state.selectedPromoId) return 0;
+    const p = D.promos.find((x) => x.id === state.selectedPromoId);
+    return p ? p.discount : 0;
   }
 
   function startCountdown() {
@@ -160,16 +229,31 @@
     stopCountdown();
     if (!state.pendingBooking) return;
     const b = state.pendingBooking;
+    if (b.method === "WALLET") {
+      if (state.walletBalance < b.total) {
+        showToast("Saldo JagaSport tidak mencukupi. Pilih QRIS atau Virtual Account.");
+        startCountdown();
+        return;
+      }
+      state.walletBalance -= b.total;
+    }
     b.slots.forEach((s) => {
       state.slotState[slotKey(b.courtId, b.date, s)] = {
         status: "booked",
-        by: "Budi Santoso (" + b.method + ")",
+        by: `${state.userName} (${b.method})`,
         bookingId: b.id
       };
     });
     b.status = "CONFIRMED";
     state.merchantWalletEscrow += b.price;
     state.bookings.unshift(b);
+    state.notifications.unshift({
+      id: "n" + Date.now(),
+      title: "Pembayaran Lunas",
+      desc: `${b.venueName} • ${b.dateLabel} (${b.slots.join(", ")}) siap masuk!`,
+      time: "Baru saja",
+      unread: true
+    });
     state.selectedTicketId = b.id;
     state.pendingBooking = null;
     state.customerTab = "tickets";
@@ -183,7 +267,7 @@
       <div class="demo-bar">
         <div class="demo-brand">
           <img src="assets/logo-sportbook.svg" alt="jaga.sport" style="height:22px;" />
-          <span class="badge b-muted">Multi-Lokasi &amp; Multi-Olahraga</span>
+          <span class="badge b-ok">JagaSport • Live Prototype</span>
         </div>
         <div class="role-switch" role="tablist" aria-label="Pilih Platform Role">
           <button class="role-btn ${state.role === "customer" ? "active" : ""}" data-role="customer">1. APK Customer</button>
@@ -194,36 +278,71 @@
     `;
   }
 
+  function renderMiniStatusBar(mode = "light") {
+    return `
+      <div class="status-mini-bar ${mode}">
+        <span>9:30</span>
+        <span style="display:inline-flex;align-items:center;gap:6px;font-size:10.5px;">
+          <span>▲</span>
+          <span style="display:inline-block;width:16px;height:9px;border:1.5px solid currentColor;border-radius:2px;padding:1px;">
+            <span style="display:block;width:10px;height:100%;background:currentColor;"></span>
+          </span>
+        </span>
+      </div>
+    `;
+  }
+
   // =========================================================================
-  // 1. APK CUSTOMER (MOBILE)
+  // 1. APK CUSTOMER (MOBILE — REFERENCE MATCH + WORKING FLOWS)
   // =========================================================================
   function renderCustomerWebview() {
+    if (state.customerStage === "splash") {
+      return `
+        <div class="webview-stage">
+          <main class="webview-shell">${renderCustomerSplash()}</main>
+        </div>
+      `;
+    }
+    if (state.customerStage === "auth") {
+      return `
+        <div class="webview-stage">
+          <main class="webview-shell">${renderCustomerAuth()}</main>
+        </div>
+      `;
+    }
+
     let bodyHtml = "";
     const showBottomNav = !state.customerSubpage;
 
-    if (state.customerSubpage === "detail") bodyHtml = renderVenueDetail();
+    if (state.customerSubpage === "maps") bodyHtml = renderCustomerMaps();
+    else if (state.customerSubpage === "detail") bodyHtml = renderVenueDetail();
     else if (state.customerSubpage === "checkout") bodyHtml = renderCheckout();
     else if (state.customerSubpage === "ticket_detail") bodyHtml = renderTicketDetail();
     else if (state.customerSubpage === "refund_form") bodyHtml = renderRefundForm();
-    else if (state.customerTab === "home") bodyHtml = renderCustomerHome();
     else if (state.customerTab === "venues") bodyHtml = renderCustomerVenues();
     else if (state.customerTab === "tickets") bodyHtml = renderCustomerTickets();
+    else if (state.customerTab === "home") bodyHtml = renderCustomerHome();
+    else if (state.customerTab === "playpins") bodyHtml = renderCustomerPlayPins();
     else if (state.customerTab === "account") bodyHtml = renderCustomerAccount();
 
+    // Bottom Navigation: Venue (kiri) | Tiket | Beranda (tengah) | Play Pins | Profil (kanan)
     const bottomNavHtml = showBottomNav
       ? `
-        <nav class="bottom-nav" aria-label="Navigasi APK Customer">
-          <button class="nav-item ${state.customerTab === "home" ? "active" : ""}" data-ctab="home">
-            ${icon("home")}<span>Beranda</span>
-          </button>
+        <nav class="bottom-nav bottom-nav-5" aria-label="Navigasi APK Customer">
           <button class="nav-item ${state.customerTab === "venues" ? "active" : ""}" data-ctab="venues">
-            ${icon("search")}<span>Lapangan</span>
+            ${icon("venue")}<span>Venue</span>
           </button>
           <button class="nav-item ${state.customerTab === "tickets" ? "active" : ""}" data-ctab="tickets">
             ${icon("ticket")}<span>Tiket</span>
           </button>
+          <button class="nav-item ${state.customerTab === "home" ? "active" : ""}" data-ctab="home">
+            ${state.customerTab === "home" ? icon("homeFill") : icon("home")}<span>Beranda</span>
+          </button>
+          <button class="nav-item ${state.customerTab === "playpins" ? "active" : ""}" data-ctab="playpins">
+            ${state.customerTab === "playpins" ? icon("bookmarkFill") : icon("bookmark")}<span>Play Pins</span>
+          </button>
           <button class="nav-item ${state.customerTab === "account" ? "active" : ""}" data-ctab="account">
-            ${icon("user")}<span>Akun</span>
+            ${icon("user")}<span>Profil</span>
           </button>
         </nav>
       `
@@ -239,8 +358,103 @@
     `;
   }
 
+  function renderCustomerSplash() {
+    return `
+      ${renderMiniStatusBar("green")}
+      <div class="splash-screen">
+        <div class="splash-pitch-bg"></div>
+        <div class="splash-center">
+          <div class="splash-logo-card">
+            <div class="splash-logo-inner">${icon("pin")}</div>
+          </div>
+          <div>
+            <div class="splash-title">JagaSport</div>
+            <div class="splash-sub">Temukan &amp; Booking Lapangan<br/>Padel • Futsal • Mini Soccer</div>
+          </div>
+        </div>
+        <div class="splash-footer">
+          <div class="splash-dots"><span></span><span></span><span></span></div>
+          <button class="btn" id="btn-splash-next" style="background:#fff;color:var(--forest);padding:10px 22px;border-radius:12px;">
+            Mulai Sekarang →
+          </button>
+        </div>
+      </div>
+    `;
+  }
+
+  function renderCustomerAuth() {
+    const isUp = state.authMode === "signup";
+    return `
+      ${renderMiniStatusBar("light")}
+      <div class="auth-screen">
+        <div class="auth-segmented">
+          <button class="auth-seg-btn ${!isUp ? "active" : ""}" data-auth-mode="signin">Sign in</button>
+          <button class="auth-seg-btn ${isUp ? "active" : ""}" data-auth-mode="signup">Sign up</button>
+        </div>
+
+        <h1 class="auth-heading">${isUp ? "Create an Account," : "Welcome back,"}</h1>
+        <p class="auth-sub">
+          ${
+            isUp
+              ? "Sign up to play, connect, and grow your sports circle."
+              : "Sign in to book courts, check live schedules, and manage tickets."
+          }
+        </p>
+
+        ${
+          isUp
+            ? `
+          <label class="auth-input-wrap">
+            <span style="color:var(--ink-muted);display:inline-flex;">${icon("user")}</span>
+            <input type="text" id="auth-name" placeholder="Your name" value="${state.userName}" />
+          </label>
+        `
+            : ""
+        }
+
+        <label class="auth-input-wrap">
+          <span style="color:var(--ink-muted);display:inline-flex;">${icon("mail")}</span>
+          <input type="email" id="auth-email" placeholder="Your e-mail" value="${state.userEmail}" />
+        </label>
+
+        <label class="auth-input-wrap">
+          <span style="color:var(--ink-muted);display:inline-flex;">${icon("lock")}</span>
+          <input type="${state.authShowPass ? "text" : "password"}" id="auth-pass" placeholder="Your password" value="jagasport123" />
+          <button type="button" class="auth-eye-btn" id="btn-toggle-pass" aria-label="Tampilkan password">
+            ${state.authShowPass ? icon("eye") : icon("eyeOff")}
+          </button>
+        </label>
+
+        ${
+          !isUp
+            ? `<div style="text-align:right;margin:-4px 0 14px;"><button type="button" id="btn-forgot-pass" style="background:none;border:none;color:var(--forest);font-size:12px;font-weight:600;cursor:pointer;">Lupa password?</button></div>`
+            : `<div style="height:8px;"></div>`
+        }
+
+        <button class="btn btn-forest btn-block" id="btn-auth-submit">${isUp ? "Sign up" : "Sign in"}</button>
+
+        <div class="auth-divider">Or continue with</div>
+
+        <div class="auth-social-grid">
+          <button type="button" class="auth-social-btn" data-social-login="Facebook">
+            <span style="width:20px;height:20px;border-radius:50%;background:#1877F2;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:12px;">f</span>
+            <span>Facebook</span>
+          </button>
+          <button type="button" class="auth-social-btn" data-social-login="Google">
+            <span style="width:20px;height:20px;border-radius:50%;background:#EA4335;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:11px;">G</span>
+            <span>Google</span>
+          </button>
+        </div>
+
+        <button type="button" id="btn-auth-guest" style="margin-top:auto;padding-top:16px;background:none;border:none;color:var(--ink-muted);font-size:12px;font-weight:600;cursor:pointer;">
+          Masuk langsung sebagai Demo Customer →
+        </button>
+      </div>
+    `;
+  }
+
   function getFilteredVenues() {
-    return state.venues.filter((v) => {
+    let list = state.venues.filter((v) => {
       const okCat = state.selectedCategory === "ALL" || v.sports.includes(state.selectedCategory);
       const okCity = state.selectedCity === "Semua Kota" || v.city === state.selectedCity;
       const q = state.searchQuery.trim().toLowerCase();
@@ -249,9 +463,19 @@
         !q ||
         v.name.toLowerCase().includes(q) ||
         v.address.toLowerCase().includes(q) ||
+        v.city.toLowerCase().includes(q) ||
         sportsText.includes(q);
       return okCat && okCity && okQ;
     });
+
+    if (state.venueSort === "cheapest") {
+      list = [...list].sort((a, b) => getVenueMinPrice(a, state.selectedCategory) - getVenueMinPrice(b, state.selectedCategory));
+    } else if (state.venueSort === "rating") {
+      list = [...list].sort((a, b) => Number(b.rating) - Number(a.rating));
+    } else {
+      list = [...list].sort((a, b) => parseFloat(a.distance) - parseFloat(b.distance));
+    }
+    return list;
   }
 
   function renderCategoryStrip() {
@@ -271,45 +495,180 @@
     `;
   }
 
-  function renderCustomerHome() {
-    const filtered = getFilteredVenues();
+  function renderSpotCard(v) {
+    const isPinned = state.pinnedVenueIds.includes(v.id);
+    const minPrice = getVenueMinPrice(v, state.selectedCategory);
+    const availCount = countVenueAvailableSlots(v, state.selectedDateId, state.selectedCategory, state.preferredSlotTime);
+    const sportsLbl = v.sports.map((s) => D.sportLabels[s]).join(" • ");
     return `
-      <header class="app-header">
-        <img src="assets/logo-sportbook.svg" alt="jaga.sport" class="logo" />
-        <button class="city-btn" id="btn-city-modal">${icon("pin")} <span>${state.selectedCity}</span></button>
-      </header>
-      <div class="app-content">
-        <div class="promo-wrap">
-          <div class="promo-track">
-            <div class="promo-card" data-open-venue="v1">
-              <img src="assets/images/banner-promo-1.png" alt="Promo Booking Padel dan Mini Soccer" />
-            </div>
-            <div class="promo-card" data-open-venue="v2">
-              <img src="assets/images/banner-promo-2.png" alt="Lapangan Standar Internasional" />
-            </div>
+      <article class="spot-card" data-open-venue="${v.id}">
+        <div class="spot-thumb">
+          <img src="${v.image}" alt="${v.name}" />
+        </div>
+        <div class="spot-info">
+          <div class="spot-top">
+            <h3 class="spot-name">${v.name}</h3>
+            <button type="button" class="spot-pin-btn ${isPinned ? "pinned" : ""}" data-toggle-pin="${v.id}" aria-label="Simpan ke Play Pins">
+              ${isPinned ? icon("bookmarkFill") : icon("bookmark")}
+            </button>
+          </div>
+          <div class="spot-addr">${v.shortAddress || v.address} • ${v.distance}</div>
+          <div class="spot-stars">
+            ${icon("star")}${icon("star")}${icon("star")}${icon("star")}${icon("star")}
+            <span style="margin-left:3px;">(${v.reviews})</span>
+          </div>
+          <div class="spot-sports-row">
+            <span>${sportsLbl}</span>
+            <span class="spot-price-pill">${availCount > 0 ? rp(minPrice) : "Penuh jam ini"}</span>
           </div>
         </div>
+      </article>
+    `;
+  }
 
-        <div class="search-wrap">
-          <label class="search-box">
+  function renderCustomerHome() {
+    const filtered = getFilteredVenues();
+    const dObj = getSelectedDateObj();
+    const unreadCount = state.notifications.filter((n) => n.unread).length;
+    const locTitle = state.selectedCity === "Semua Kota" ? "Kemang, Jakarta Selatan" : state.selectedCity;
+
+    return `
+      ${renderMiniStatusBar("green")}
+      <header class="green-home-header">
+        <div class="green-header-top">
+          <button class="loc-trigger" id="btn-city-modal">
+            <div class="loc-title">${icon("navArrow")} <span>${locTitle} ▾</span></div>
+            <div class="loc-sub">Jl. Kemang Timur No. 28 • ${dObj.day}, ${dObj.label}</div>
+          </button>
+          <div class="header-actions">
+            <button class="bell-btn" id="btn-open-notif" aria-label="Notifikasi">
+              ${icon("bell")}
+              ${unreadCount > 0 ? `<span class="bell-dot"></span>` : ""}
+            </button>
+            <button class="avatar-btn" data-ctab="account" aria-label="Profil">
+              <img src="assets/images/avatar-user.jpg" alt="${state.userName}" />
+            </button>
+          </div>
+        </div>
+        <div class="green-search-row">
+          <label class="green-search-box">
             ${icon("search")}
             <input type="text" id="input-search" placeholder="Cari venue padel, futsal, mini soccer..." value="${state.searchQuery}" />
           </label>
+          <button class="green-filter-btn" id="btn-open-time-modal" aria-label="Filter Jam Main">
+            ${icon("sliders")}
+          </button>
+        </div>
+      </header>
+
+      <div class="app-content">
+        <!-- Bar Pencarian Tanggal & Jam Main ala tiket.com -->
+        <div class="booking-time-wrap">
+          <button class="booking-time-bar" id="btn-booking-time-bar">
+            <div class="time-bar-col">
+              <span style="color:var(--accent);display:inline-flex;">${icon("calendar")}</span>
+              <div>
+                <small>Tanggal</small>
+                <strong>${dObj.day}, ${dObj.label}</strong>
+              </div>
+            </div>
+            <span class="time-bar-divider"></span>
+            <div class="time-bar-col grow">
+              <span style="color:var(--accent);display:inline-flex;">${icon("clock")}</span>
+              <div>
+                <small>Jam Main (${state.preferredDuration} Jam)</small>
+                <strong>${formatTimeRangeLabel()}</strong>
+              </div>
+            </div>
+            <span class="time-bar-cta">Cari Slot</span>
+          </button>
         </div>
 
-        ${renderCategoryStrip()}
-
-        <div class="sec-head">
-          <h2>Lapangan Tersedia</h2>
-          <button class="sec-link" data-ctab="venues">Semua (${filtered.length})</button>
+        <!-- 4 Menu Ikon ala /mockup-webview/ + Maps -->
+        <div class="sport-menu-grid">
+          <button class="sport-menu-tile" data-home-sport="PADEL">
+            <div class="sport-tile-icon" style="background:#E0F2FE;">
+              <img src="assets/icons/padel.svg" alt="Padel" />
+            </div>
+            <span>Padel</span>
+          </button>
+          <button class="sport-menu-tile" data-home-sport="MINI_SOCCER">
+            <div class="sport-tile-icon" style="background:#DCFCE7;">
+              <img src="assets/icons/minisoccer.svg" alt="Mini Soccer" />
+            </div>
+            <span>Mini Soccer</span>
+          </button>
+          <button class="sport-menu-tile" data-home-sport="FUTSAL">
+            <div class="sport-tile-icon" style="background:#CCFBF1;">
+              <img src="assets/icons/futsal.svg" alt="Futsal" />
+            </div>
+            <span>Futsal</span>
+          </button>
+          <button class="sport-menu-tile" id="btn-open-maps-home">
+            <div class="sport-tile-icon" style="background:#ECFDF5;">
+              ${icon("map")}
+            </div>
+            <span>Maps</span>
+          </button>
         </div>
 
-        <div class="venue-list">
+        <!-- Spots near you (Di atas Promo Pilihan) -->
+        <div class="sec-head" style="padding-top:6px;">
+          <h2>Spots near you</h2>
+          <button class="sec-link" data-ctab="venues">View all →</button>
+        </div>
+
+        <div class="venue-list" style="gap:10px;margin-bottom:14px;">
           ${
             filtered.length === 0
-              ? `<div class="card" style="text-align:center;color:var(--ink-muted);">Tidak ada venue yang cocok dengan filter ini.</div>`
-              : filtered.map((v) => renderVenueCard(v)).join("")
+              ? `<div class="card" style="text-align:center;color:var(--ink-muted);">Tidak ada venue cocok. <button class="sec-link" id="btn-reset-filter">Reset Filter</button></div>`
+              : filtered.slice(0, 3).map((v) => renderSpotCard(v)).join("")
           }
+        </div>
+
+        <!-- Promo Pilihan Slider (Di bawah Spots near you) -->
+        <div class="sec-head">
+          <h2>Promo Pilihan</h2>
+          <button class="sec-link" id="btn-open-vouchers">Voucher (${state.claimedPromos.length}) →</button>
+        </div>
+
+        <div class="promo-slider-track" id="promo-slider-track">
+          ${D.promos
+            .map((p) => {
+              const isClaimed = state.claimedPromos.includes(p.id);
+              const themeCls = p.theme === "dark" ? "theme-dark" : p.theme === "emerald" ? "theme-emerald" : "theme-green";
+              return `
+                <div class="promo-banner-card ${themeCls}" data-promo-card="${p.id}">
+                  <div class="promo-top-row">
+                    <span class="promo-limited-pill">${p.badge}</span>
+                    <span style="font-size:11px;font-weight:700;opacity:0.9;">JagaSport</span>
+                  </div>
+                  <div>
+                    <div class="promo-title-big">${p.title}</div>
+                    <div class="promo-highlight-row">
+                      <strong>${p.highlight}</strong>
+                      <span class="promo-yellow-tag">${p.tag}</span>
+                    </div>
+                  </div>
+                  <div class="promo-foot-row">
+                    <span>${p.subtitle}</span>
+                    <button type="button" class="promo-claim-btn ${isClaimed ? "claimed" : ""}" data-claim-promo="${p.id}">
+                      ${isClaimed ? "Diklaim ✓" : "Claim"}
+                    </button>
+                  </div>
+                </div>
+              `;
+            })
+            .join("")}
+        </div>
+
+        <div class="promo-dots">
+          ${D.promos
+            .map(
+              (p, i) =>
+                `<button type="button" class="promo-dot ${state.promoSlideIndex === i ? "active" : ""}" data-slide-idx="${i}" aria-label="Slide ${i + 1}"></button>`
+            )
+            .join("")}
         </div>
       </div>
     `;
@@ -318,53 +677,223 @@
   function renderCustomerVenues() {
     const filtered = getFilteredVenues();
     return `
+      ${renderMiniStatusBar("light")}
       <header class="app-header">
-        <strong style="font-size:15.5px;">Daftar Lapangan</strong>
-        <button class="city-btn" id="btn-city-modal">${icon("pin")} <span>${state.selectedCity}</span></button>
+        <div>
+          <strong style="font-size:16px;">Daftar Venue</strong>
+          <div style="font-size:11px;color:var(--ink-muted);">${filtered.length} lapangan • ${getSelectedDateObj().day}, ${getSelectedDateObj().label}</div>
+        </div>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="city-btn" id="btn-open-maps-venues" style="border-color:var(--accent-border);color:var(--forest);background:var(--accent-soft);">
+            ${icon("pin")} <span>Maps</span>
+          </button>
+          <button class="city-btn" id="btn-city-modal">${state.selectedCity === "Semua Kota" ? "Semua" : state.selectedCity} ▾</button>
+        </div>
       </header>
       <div class="app-content">
         <div class="search-wrap">
           <label class="search-box">
             ${icon("search")}
-            <input type="text" id="input-search" placeholder="Filter nama venue atau alamat..." value="${state.searchQuery}" />
+            <input type="text" id="input-search" placeholder="Cari nama venue, kota, olahraga..." value="${state.searchQuery}" />
           </label>
         </div>
         ${renderCategoryStrip()}
+        <div style="padding:0 16px 10px;display:flex;justify-content:space-between;align-items:center;gap:8px;">
+          <button class="btn btn-outline btn-sm" id="btn-booking-time-bar" style="font-size:11px;padding:5px 10px;">
+            ${icon("clock")} ${formatTimeRangeLabel()}
+          </button>
+          <select id="select-venue-sort" class="form-control" style="width:auto;padding:5px 10px;font-size:11.5px;font-weight:600;border-radius:999px;">
+            <option value="nearest" ${state.venueSort === "nearest" ? "selected" : ""}>Terdekat</option>
+            <option value="cheapest" ${state.venueSort === "cheapest" ? "selected" : ""}>Termurah</option>
+            <option value="rating" ${state.venueSort === "rating" ? "selected" : ""}>Rating Tertinggi</option>
+          </select>
+        </div>
         <div class="venue-list">
-          ${filtered.map((v) => renderVenueCard(v)).join("")}
+          ${
+            filtered.length === 0
+              ? `<div class="card" style="text-align:center;color:var(--ink-muted);">Tidak ada venue yang cocok. <button class="sec-link" id="btn-reset-filter">Reset Filter</button></div>`
+              : filtered.map((v) => renderSpotCard(v)).join("")
+          }
         </div>
       </div>
     `;
   }
 
-  function renderVenueCard(v) {
-    const minPrice = getVenueMinPrice(v, state.selectedCategory);
+  function renderCustomerPlayPins() {
+    const q = state.searchQuery.trim().toLowerCase();
+    const pinnedList = state.venues.filter((v) => {
+      if (!state.pinnedVenueIds.includes(v.id)) return false;
+      return !q || v.name.toLowerCase().includes(q) || v.address.toLowerCase().includes(q);
+    });
+    const unreadCount = state.notifications.filter((n) => n.unread).length;
+
     return `
-      <article class="venue-card" data-open-venue="${v.id}">
-        <div class="venue-thumb">
-          <img src="${v.image}" alt="${v.name}" />
-          <div style="position:absolute;top:10px;left:10px;display:flex;gap:5px;flex-wrap:wrap;">
-            ${v.sports
+      ${renderMiniStatusBar("light")}
+      <header class="playpins-header">
+        <button class="back-btn" id="btn-back-home" aria-label="Kembali">${icon("back")}</button>
+        <span class="playpins-title">Play Pins</span>
+        <div class="header-actions">
+          <button class="bell-btn light" id="btn-open-notif" aria-label="Notifikasi">
+            ${icon("bell")}
+            ${unreadCount > 0 ? `<span class="bell-dot" style="border-color:#fff;"></span>` : ""}
+          </button>
+          <button class="avatar-btn" data-ctab="account" style="border-color:var(--border);">
+            <img src="assets/images/avatar-user.jpg" alt="${state.userName}" />
+          </button>
+        </div>
+      </header>
+      <div class="app-content">
+        <div class="search-wrap" style="padding-top:4px;">
+          <label class="search-box" style="border-radius:11px;">
+            ${icon("search")}
+            <input type="text" id="input-search" placeholder="search your saved spots..." value="${state.searchQuery}" />
+          </label>
+        </div>
+        <div class="playpins-sub">all your saved turfs in one space !</div>
+
+        ${
+          pinnedList.length === 0
+            ? `
+          <div class="pad-box">
+            <div class="card" style="text-align:center;padding:24px 16px;">
+              <strong style="display:block;margin-bottom:6px;">Belum ada Play Pins tersimpan</strong>
+              <p style="font-size:12px;color:var(--ink-muted);margin-bottom:12px;">Tekan ikon bookmark pada kartu venue untuk menyimpannya di sini.</p>
+              <button class="btn btn-primary btn-sm" data-ctab="venues">Jelajahi Lapangan</button>
+            </div>
+          </div>
+        `
+            : `
+          <div class="playpins-grid">
+            ${pinnedList
               .map(
-                (s) => `<span class="venue-sport-tag" style="position:static;">${D.sportLabels[s]}</span>`
+                (v) => `
+              <div class="pin-grid-card" data-open-venue="${v.id}">
+                <div class="pin-photo-wrap">
+                  <img src="${v.image}" alt="${v.name}" />
+                  <button type="button" class="pin-unpin-btn" data-toggle-pin="${v.id}" aria-label="Hapus dari Play Pins">
+                    ${icon("bookmarkFill")}
+                  </button>
+                  <span class="pin-sport-pill">${v.sports.map((s) => D.sportLabels[s]).join(" • ")}</span>
+                </div>
+                <div class="pin-card-name">${v.name}</div>
+                <div class="pin-card-meta">${v.shortAddress || v.city}</div>
+                <div class="pin-card-meta">${v.distance} • ★ ${v.rating}</div>
+              </div>
+            `
+              )
+              .join("")}
+          </div>
+        `
+        }
+      </div>
+    `;
+  }
+
+  function renderCustomerMaps() {
+    const filtered = getFilteredVenues();
+    const activeVenue =
+      filtered.find((v) => v.id === state.mapSelectedVenueId) || filtered[0] || state.venues[0];
+    if (activeVenue) state.mapSelectedVenueId = activeVenue.id;
+
+    const minPrice = activeVenue ? getVenueMinPrice(activeVenue, state.selectedCategory) : 0;
+    const availCount = activeVenue
+      ? countVenueAvailableSlots(activeVenue, state.selectedDateId, state.selectedCategory, null)
+      : 0;
+    const isPinned = activeVenue && state.pinnedVenueIds.includes(activeVenue.id);
+
+    return `
+      ${renderMiniStatusBar("light")}
+      <div class="maps-shell">
+        <div class="maps-top-overlay">
+          <div class="maps-search-bar">
+            <button type="button" class="back-btn" id="btn-back-home" style="width:30px;height:30px;flex-shrink:0;" aria-label="Kembali">
+              ${icon("back")}
+            </button>
+            <input type="text" id="input-search" placeholder="Cari venue atau kota di peta..." value="${state.searchQuery}" />
+            <button type="button" id="btn-booking-time-bar" style="background:var(--accent-soft);color:var(--forest);border:none;border-radius:8px;padding:5px 8px;font-size:10.5px;font-weight:700;cursor:pointer;">
+              ${getSelectedDateObj().label}
+            </button>
+          </div>
+          <div class="maps-chip-row">
+            ${D.categories
+              .map(
+                (c) => `
+              <button type="button" class="maps-chip ${state.selectedCategory === c.id ? "active" : ""}" data-cat="${c.id}">
+                ${c.label}
+              </button>
+            `
               )
               .join("")}
           </div>
         </div>
-        <div class="venue-body">
-          <div class="venue-row-top">
-            <h3 class="venue-title">${v.name}</h3>
-            <span class="venue-rating">${icon("star")} ${v.rating}</span>
-          </div>
-          <div class="venue-meta">${v.city} • ${v.distance} • ${v.courts.length} lapangan</div>
-          <div class="venue-foot">
-            <div class="price-tag">
-              <span>Mulai </span><strong>${rp(minPrice)}</strong><span>/jam</span>
-            </div>
-            <span class="badge b-ok">Pilih Jadwal</span>
+
+        <div class="maps-viewport" id="maps-viewport">
+          <div class="maps-canvas" id="maps-canvas" style="transform:translate(${state.mapPanX}px, ${state.mapPanY}px) scale(${state.mapZoom});">
+            <div class="maps-road-river"></div>
+            <span class="maps-area-label" style="left:14%;top:60%;">Tangerang / BSD</span>
+            <span class="maps-area-label" style="left:28%;top:36%;">Kemang</span>
+            <span class="maps-area-label" style="left:58%;top:28%;">Pancoran</span>
+            <span class="maps-area-label" style="left:72%;top:56%;">Bandung</span>
+
+            <div class="maps-my-loc" title="Lokasi Anda"></div>
+
+            ${filtered
+              .map((v, idx) => {
+                const vx = v.mapX != null ? v.mapX : 25 + ((idx * 21) % 55);
+                const vy = v.mapY != null ? v.mapY : 32 + ((idx * 17) % 45);
+                const vMin = getVenueMinPrice(v, state.selectedCategory);
+                const isSel = activeVenue && activeVenue.id === v.id;
+                return `
+                  <button type="button" class="maps-pin ${isSel ? "active" : ""}" style="left:${vx}%;top:${vy}%;" data-map-pin="${v.id}">
+                    <span>${rp(vMin).replace("Rp", "")}</span>
+                  </button>
+                `;
+              })
+              .join("")}
           </div>
         </div>
-      </article>
+
+        <div class="maps-zoom-controls">
+          <button type="button" class="maps-zoom-btn" id="btn-map-zoom-in" aria-label="Perbesar">+</button>
+          <button type="button" class="maps-zoom-btn" id="btn-map-zoom-out" aria-label="Perkecil">−</button>
+          <button type="button" class="maps-zoom-btn" id="btn-map-reset" aria-label="Reset Peta" style="font-size:13px;">⌖</button>
+        </div>
+
+        ${
+          activeVenue
+            ? `
+          <div class="maps-preview-sheet">
+            <div style="display:flex;gap:10px;align-items:center;">
+              <div class="spot-thumb" style="width:94px;height:82px;cursor:pointer;" data-open-venue="${activeVenue.id}">
+                <img src="${activeVenue.image}" alt="${activeVenue.name}" />
+              </div>
+              <div style="flex:1;min-width:0;">
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+                  <strong style="font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${activeVenue.name}</strong>
+                  <button type="button" class="spot-pin-btn ${isPinned ? "pinned" : ""}" data-toggle-pin="${activeVenue.id}">
+                    ${isPinned ? icon("bookmarkFill") : icon("bookmark")}
+                  </button>
+                </div>
+                <div style="font-size:11px;color:var(--ink-muted);margin-top:2px;">${activeVenue.shortAddress || activeVenue.address} • ${activeVenue.distance}</div>
+                <div style="display:flex;align-items:center;gap:6px;margin-top:4px;font-size:11px;">
+                  <span style="display:inline-flex;align-items:center;gap:2px;font-weight:700;">${icon("star")} ${activeVenue.rating}</span>
+                  <span class="badge b-ok" style="padding:2px 7px;font-size:10px;">${availCount} slot tersedia</span>
+                </div>
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-top:6px;">
+                  <span style="font-size:12.5px;font-weight:800;color:var(--forest);">Mulai ${rp(minPrice)}/jam</span>
+                  <button type="button" class="btn btn-primary btn-sm" style="padding:5px 12px;font-size:11.5px;" data-open-venue="${activeVenue.id}">Lihat Jadwal →</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        `
+            : `
+          <div class="maps-preview-sheet" style="text-align:center;">
+            <span style="font-size:12px;color:var(--ink-muted);">Tidak ada venue pada filter peta ini.</span>
+          </div>
+        `
+        }
+      </div>
     `;
   }
 
@@ -377,17 +906,22 @@
     const court = sportCourts.find((c) => c.id === state.selectedCourtId) || sportCourts[0];
     if (court) state.selectedCourtId = court.id;
     const totalSelected = state.selectedSlots.reduce((acc, s) => acc + s.price, 0);
+    const isPinned = state.pinnedVenueIds.includes(venue.id);
 
     return `
+      ${renderMiniStatusBar("light")}
       <header class="sub-header">
         <button class="back-btn" id="btn-back-home" aria-label="Kembali">${icon("back")}</button>
-        <div>
-          <div style="font-size:14.5px;font-weight:700;">${venue.name}</div>
-          <div style="font-size:11.5px;color:var(--ink-muted);">${venue.address}</div>
+        <div style="flex:1;min-width:0;">
+          <div style="font-size:14.5px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${venue.name}</div>
+          <div style="font-size:11.5px;color:var(--ink-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${venue.address}</div>
         </div>
+        <button type="button" class="spot-pin-btn ${isPinned ? "pinned" : ""}" data-toggle-pin="${venue.id}" aria-label="Simpan Play Pins">
+          ${isPinned ? icon("bookmarkFill") : icon("bookmark")}
+        </button>
       </header>
       <div class="app-content" style="padding-bottom:92px;">
-        <img src="${venue.image}" alt="${venue.name}" style="width:100%;height:165px;object-fit:cover;display:block;" />
+        <img src="${venue.image}" alt="${venue.name}" style="width:100%;height:170px;object-fit:cover;display:block;" />
         <div class="pad-box">
           <div class="card">
             <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;flex-wrap:wrap;gap:6px;">
@@ -478,7 +1012,7 @@
             <div style="font-size:11px;color:var(--ink-muted);">${D.sportLabels[state.selectedVenueSport]} • ${state.selectedSlots.length} jam</div>
             <div style="font-size:16px;font-weight:800;">${rp(totalSelected)}</div>
           </div>
-          <button class="btn btn-primary" id="btn-go-checkout">Lanjut Bayar</button>
+          <button class="btn btn-forest" style="padding:0 18px;height:42px;border-radius:10px;" id="btn-go-checkout">Kunci Slot →</button>
         </div>
       `
           : ""
@@ -489,7 +1023,9 @@
   function renderCheckout() {
     const b = state.pendingBooking;
     if (!b) return "";
+    const discount = b.discount || 0;
     return `
+      ${renderMiniStatusBar("light")}
       <header class="sub-header">
         <button class="back-btn" id="btn-cancel-checkout" aria-label="Batalkan">${icon("back")}</button>
         <div>
@@ -513,10 +1049,19 @@
           <div style="display:flex;justify-content:space-between;font-size:12.5px;margin-bottom:5px;">
             <span>Sewa (${b.slots.join(", ")})</span><span>${rp(b.price)}</span>
           </div>
-          <div style="display:flex;justify-content:space-between;font-size:12.5px;padding-bottom:8px;border-bottom:1px solid var(--border);">
+          <div style="display:flex;justify-content:space-between;font-size:12.5px;margin-bottom:5px;">
             <span>Biaya Layanan</span><span>${rp(b.fee)}</span>
           </div>
-          <div style="display:flex;justify-content:space-between;font-size:15px;font-weight:800;margin-top:8px;">
+          ${
+            discount > 0
+              ? `
+            <div style="display:flex;justify-content:space-between;font-size:12.5px;color:var(--ok-ink);font-weight:600;margin-bottom:5px;">
+              <span>Promo (${b.promoCode})</span><span>-${rp(discount)}</span>
+            </div>
+          `
+              : ""
+          }
+          <div style="display:flex;justify-content:space-between;font-size:15px;font-weight:800;padding-top:8px;margin-top:6px;border-top:1px solid var(--border);">
             <span>Total</span><span style="color:var(--accent);">${rp(b.total)}</span>
           </div>
         </div>
@@ -526,7 +1071,7 @@
           ${[
             { id: "QRIS", label: "QRIS (Semua Bank & E-Wallet)", tag: "Instan" },
             { id: "VA_BCA", label: "Virtual Account (BCA / Mandiri / BNI)", tag: "Otomatis" },
-            { id: "EWALLET_GOPAY", label: "E-Wallet (GoPay / OVO / Dana)", tag: "Instan" }
+            { id: "WALLET", label: `Saldo JagaSport (${rp(state.walletBalance)})`, tag: "Saldo" }
           ]
             .map(
               (m) => `
@@ -546,19 +1091,25 @@
               <div style="font-size:11px;color:var(--ink-muted);">Pindai kode QR menggunakan aplikasi pembayaran Anda</div>
             </div>
           `
-              : `
+              : state.paymentMethod === "VA_BCA"
+              ? `
             <div style="background:var(--surface-subtle);border-radius:var(--radius-md);padding:10px;margin-top:8px;text-align:center;">
-              <div style="font-size:11px;color:var(--ink-muted);">Nomor Virtual Account (${state.paymentMethod})</div>
+              <div style="font-size:11px;color:var(--ink-muted);">Nomor Virtual Account</div>
               <div style="font-size:15.5px;font-weight:700;letter-spacing:1px;margin-top:2px;">8801 2026 0084 9912</div>
+            </div>
+          `
+              : `
+            <div style="background:var(--accent-soft);border-radius:var(--radius-md);padding:10px;margin-top:8px;text-align:center;font-size:12px;color:var(--accent-ink);">
+              Pembayaran dipotong otomatis dari Saldo JagaSport Anda.
             </div>
           `
           }
         </div>
 
         <div class="card" style="background:var(--info-soft);border-color:var(--info-border);">
-          <div style="font-size:12px;font-weight:700;color:var(--info-ink);margin-bottom:8px;">Uji Simulasi Webhook Payment Gateway</div>
+          <div style="font-size:12px;font-weight:700;color:var(--info-ink);margin-bottom:8px;">Simulasi Pembayaran &amp; Webhook</div>
           <div style="display:flex;flex-direction:column;gap:8px;">
-            <button class="btn btn-ok btn-block" id="btn-sim-paid">Simulasi Bayar Lunas (Terbit Tiket)</button>
+            <button class="btn btn-forest btn-block" id="btn-sim-paid">Konfirmasi &amp; Bayar Lunas (Terbit Tiket)</button>
             <button class="btn btn-outline-danger btn-block" id="btn-sim-expire">Simulasi Waktu Habis (Slot Terbuka)</button>
           </div>
         </div>
@@ -567,36 +1118,52 @@
   }
 
   function renderCustomerTickets() {
+    const activeList = state.bookings.filter((b) => b.status === "CONFIRMED");
+    const historyList = state.bookings.filter((b) => b.status !== "CONFIRMED");
+    const shown = state.ticketFilter === "active" ? activeList : historyList;
+
     return `
-      <header class="app-header">
-        <strong style="font-size:15.5px;">Tiket Saya</strong>
-        <span class="badge b-ok">Saldo ${rp(state.walletBalance)}</span>
+      ${renderMiniStatusBar("green")}
+      <header class="green-home-header" style="padding-bottom:14px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <strong style="font-size:17.5px;">Tiket Saya</strong>
+          <span class="badge" style="background:#fff;color:var(--forest);">Saldo ${rp(state.walletBalance)}</span>
+        </div>
       </header>
       <div class="app-content pad-box">
-        ${state.bookings
-          .map((b) => {
-            let badge = `<span class="badge b-ok">Lunas</span>`;
-            if (b.status === "EXPIRED") badge = `<span class="badge b-muted">Expired</span>`;
-            if (b.status === "CANCELLED") badge = `<span class="badge b-danger">Dibatalkan</span>`;
-            if (b.refund && b.refund.status === "COMPLETED") badge = `<span class="badge b-info">Refund Selesai</span>`;
-            if (b.refund && b.refund.status === "UNDER_REVIEW") badge = `<span class="badge b-warn">Refund Dicek</span>`;
-            return `
-              <div class="card" style="cursor:pointer;" data-open-ticket="${b.id}">
-                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
-                  <span style="font-size:11.5px;color:var(--ink-muted);font-weight:600;">${b.id}</span>
-                  ${badge}
-                </div>
-                <div style="font-size:14.5px;font-weight:700;">${b.venueName}</div>
-                <div style="font-size:12px;color:var(--ink-muted);margin-top:2px;">${b.courtName} • ${b.dateLabel}</div>
-                <div style="font-size:12.5px;font-weight:600;margin-top:4px;">${b.slots.join(", ")} WIB</div>
-                <div style="display:flex;justify-content:space-between;align-items:center;margin-top:10px;padding-top:10px;border-top:1px solid var(--border);">
-                  <strong>${rp(b.total)}</strong>
-                  <span style="font-size:12px;font-weight:600;color:var(--accent);">Detail Tiket</span>
-                </div>
-              </div>
-            `;
-          })
-          .join("")}
+        <div class="auth-segmented" style="margin-bottom:14px;">
+          <button class="auth-seg-btn ${state.ticketFilter === "active" ? "active" : ""}" data-tfilter="active">Aktif (${activeList.length})</button>
+          <button class="auth-seg-btn ${state.ticketFilter === "history" ? "active" : ""}" data-tfilter="history">Riwayat (${historyList.length})</button>
+        </div>
+
+        ${
+          shown.length === 0
+            ? `<div class="card" style="text-align:center;color:var(--ink-muted);padding:24px 14px;">Belum ada tiket pada tab ini.</div>`
+            : shown
+                .map((b) => {
+                  let badge = `<span class="badge b-ok">Lunas • Siap Main</span>`;
+                  if (b.status === "EXPIRED") badge = `<span class="badge b-muted">Expired</span>`;
+                  if (b.status === "CANCELLED") badge = `<span class="badge b-danger">Dibatalkan</span>`;
+                  if (b.refund && b.refund.status === "COMPLETED") badge = `<span class="badge b-info">Refund Selesai</span>`;
+                  if (b.refund && b.refund.status === "UNDER_REVIEW") badge = `<span class="badge b-warn">Refund Dicek</span>`;
+                  return `
+                    <div class="card" style="cursor:pointer;border-color:${b.status === "CONFIRMED" ? "var(--accent-border)" : "var(--border)"};" data-open-ticket="${b.id}">
+                      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+                        <span style="font-size:11.5px;color:var(--ink-muted);font-weight:600;">${b.id}</span>
+                        ${badge}
+                      </div>
+                      <div style="font-size:14.5px;font-weight:700;">${b.venueName}</div>
+                      <div style="font-size:12px;color:var(--ink-muted);margin-top:2px;">${b.courtName} • ${b.dateLabel}</div>
+                      <div style="font-size:12.5px;font-weight:700;color:var(--accent);margin-top:4px;">${b.slots.join(", ")} WIB</div>
+                      <div style="display:flex;justify-content:space-between;align-items:center;margin-top:10px;padding-top:10px;border-top:1px solid var(--border);">
+                        <strong>${rp(b.total)}</strong>
+                        <span class="badge" style="background:var(--forest);color:#fff;">${b.status === "CONFIRMED" ? "Buka Tiket QR →" : "Detail Tiket →"}</span>
+                      </div>
+                    </div>
+                  `;
+                })
+                .join("")
+        }
       </div>
     `;
   }
@@ -605,29 +1172,35 @@
     const b = state.bookings.find((x) => x.id === state.selectedTicketId) || state.bookings[0];
     if (!b) return "";
     return `
+      ${renderMiniStatusBar("light")}
       <header class="sub-header">
         <button class="back-btn" id="btn-back-tickets" aria-label="Kembali">${icon("back")}</button>
         <div>
-          <div style="font-size:14.5px;font-weight:700;">Detail Tiket</div>
+          <div style="font-size:14.5px;font-weight:700;">E-Ticket Masuk</div>
           <div style="font-size:11.5px;color:var(--ink-muted);">${b.id}</div>
         </div>
       </header>
       <div class="app-content pad-box">
-        <div class="card" style="text-align:center;">
-          <span class="badge ${b.status === "CONFIRMED" ? "b-ok" : "b-muted"}">
-            ${b.status === "CONFIRMED" ? "Lunas &amp; Terkonfirmasi" : b.status}
-          </span>
-          <div style="font-size:16px;font-weight:800;margin-top:8px;">${b.venueName}</div>
-          <div style="font-size:12px;color:var(--ink-muted);margin-top:2px;">${b.courtName} • ${b.dateLabel}</div>
-          <div style="font-size:14px;font-weight:700;color:var(--accent);margin-top:4px;">${b.slots.join(", ")} WIB</div>
-          ${
-            b.status === "CONFIRMED"
-              ? `
-            <div class="qr-box"><div class="qr-pattern"></div></div>
-            <div style="font-size:11.5px;color:var(--ink-muted);">Tunjukkan kode QR ini kepada petugas venue saat datang</div>
-          `
-              : ""
-          }
+        <div class="card" style="padding:0;overflow:hidden;text-align:center;">
+          <div style="background:linear-gradient(135deg,var(--accent),var(--accent-dark));color:#fff;padding:18px 16px;">
+            <span class="badge" style="background:#fff;color:var(--forest);">
+              ${b.status === "CONFIRMED" ? "Lunas &amp; Terkonfirmasi" : b.status}
+            </span>
+            <div style="font-size:16.5px;font-weight:800;margin-top:8px;">${b.venueName}</div>
+            <div style="font-size:12px;color:#DCFCE7;margin-top:2px;">${b.courtName} • ${b.dateLabel}</div>
+            <div style="font-size:14.5px;font-weight:800;color:var(--yellow-tag);margin-top:4px;">${b.slots.join(", ")} WIB</div>
+          </div>
+          <div style="padding:16px;">
+            ${
+              b.status === "CONFIRMED"
+                ? `
+              <div class="qr-box"><div class="qr-pattern"></div></div>
+              <div style="font-size:12.5px;font-weight:700;margin-bottom:4px;">${b.id}</div>
+              <div style="font-size:11.5px;color:var(--ink-muted);">Tunjukkan kode QR ini kepada petugas venue saat check-in</div>
+            `
+                : `<div style="font-size:12.5px;color:var(--ink-muted);">Tiket ini sudah tidak aktif (${b.status}).</div>`
+            }
+          </div>
         </div>
 
         ${
@@ -689,6 +1262,7 @@
     const bankNet = Math.max(0, baseAmount - 2500);
 
     return `
+      ${renderMiniStatusBar("light")}
       <header class="sub-header">
         <button class="back-btn" id="btn-back-ticket-detail" aria-label="Kembali">${icon("back")}</button>
         <div>
@@ -733,36 +1307,56 @@
           </div>
         </div>
 
-        <button class="btn btn-primary btn-block" id="btn-submit-refund">Konfirmasi Pembatalan</button>
+        <button class="btn btn-forest btn-block" id="btn-submit-refund">Konfirmasi Pembatalan</button>
       </div>
     `;
   }
 
   function renderCustomerAccount() {
     return `
-      <header class="app-header">
-        <strong style="font-size:15.5px;">Akun</strong>
+      ${renderMiniStatusBar("green")}
+      <header class="green-home-header" style="padding-bottom:14px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <strong style="font-size:17.5px;">Profil Saya</strong>
+          <button class="bell-btn" id="btn-open-notif">${icon("bell")}</button>
+        </div>
       </header>
       <div class="app-content pad-box">
         <div class="card" style="display:flex;align-items:center;gap:12px;">
-          <div style="width:44px;height:44px;border-radius:50%;background:var(--accent-soft);color:var(--accent-ink);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:16px;">BS</div>
-          <div>
-            <div style="font-size:15px;font-weight:700;">Budi Santoso</div>
-            <div style="font-size:12px;color:var(--ink-muted);">budi.santoso@email.com • 0812-3456-8812</div>
+          <div style="width:52px;height:52px;border-radius:50%;overflow:hidden;flex-shrink:0;border:2px solid var(--accent-border);">
+            <img src="assets/images/avatar-user.jpg" alt="${state.userName}" style="width:100%;height:100%;object-fit:cover;" />
+          </div>
+          <div style="min-width:0;flex:1;">
+            <div style="font-size:15.5px;font-weight:700;">${state.userName}</div>
+            <div style="font-size:12px;color:var(--ink-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${state.userEmail}</div>
+            <div style="font-size:11.5px;color:var(--accent-ink);font-weight:600;margin-top:2px;">Member Aktif • ${state.userPhone}</div>
+          </div>
+        </div>
+
+        <div class="card" style="background:linear-gradient(135deg,var(--accent),var(--accent-dark));color:#fff;border:none;">
+          <div style="font-size:12px;color:#DCFCE7;">Saldo JagaSport &amp; Refund</div>
+          <div style="font-size:24px;font-weight:800;margin:4px 0;">${rp(state.walletBalance)}</div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:6px;">
+            <span style="font-size:11px;color:#DCFCE7;">${state.claimedPromos.length} voucher promo diklaim</span>
+            <button class="btn btn-sm" id="btn-open-vouchers" style="background:#fff;color:var(--forest);">Lihat Voucher</button>
           </div>
         </div>
 
         <div class="card">
-          <div style="font-size:12px;color:var(--ink-muted);">Saldo Refund &amp; Booking</div>
-          <div style="font-size:22px;font-weight:800;margin:4px 0;">${rp(state.walletBalance)}</div>
-          <div style="font-size:11.5px;color:var(--ink-muted);">Dapat digunakan langsung untuk transaksi berikutnya.</div>
+          <div style="font-size:13px;font-weight:700;margin-bottom:8px;">Menu Cepat</div>
+          <div style="display:flex;justify-content:space-between;align-items:center;font-size:12.5px;padding:10px 0;border-bottom:1px solid var(--border);cursor:pointer;" data-ctab="playpins">
+            <span>Lapangan Tersimpan (Play Pins)</span><span class="badge b-ok">${state.pinnedVenueIds.length} Venue</span>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;font-size:12.5px;padding:10px 0;border-bottom:1px solid var(--border);cursor:pointer;" data-ctab="tickets">
+            <span>Tiket &amp; Riwayat Booking</span><span class="badge b-muted">${state.bookings.length}</span>
+          </div>
+          <div style="font-size:12.5px;padding:10px 0;border-bottom:1px solid var(--border);">Rekening Refund: <b>BCA 1234568812</b></div>
+          <div style="font-size:12.5px;padding:10px 0;">Ketentuan Pembatalan H-24 Jam</div>
         </div>
 
-        <div class="card">
-          <div style="font-size:13px;font-weight:700;margin-bottom:8px;">Pengaturan &amp; Bantuan</div>
-          <div style="font-size:12.5px;padding:9px 0;border-bottom:1px solid var(--border);">Rekening Tujuan Refund: <b>BCA 1234568812</b></div>
-          <div style="font-size:12.5px;padding:9px 0;border-bottom:1px solid var(--border);">Ketentuan Pembatalan H-24 Jam</div>
-          <div style="font-size:12.5px;padding:9px 0;">Pusat Bantuan Support</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+          <button class="btn btn-outline btn-sm" id="btn-replay-splash">Putar Splash Screen</button>
+          <button class="btn btn-outline-danger btn-sm" id="btn-logout-auth">Keluar / Sign In</button>
         </div>
       </div>
     `;
@@ -1391,6 +1985,117 @@
         </div>
       `;
     }
+    if (state.modal.type === "time_picker") {
+      return `
+        <div class="modal-backdrop" id="modal-close-bg">
+          <div class="modal-card" style="max-width:390px;">
+            <strong style="font-size:15.5px;display:block;margin-bottom:4px;">Cari Jadwal &amp; Jam Main</strong>
+            <p style="font-size:11.5px;color:var(--ink-muted);margin-bottom:12px;">Pilih tanggal &amp; jam main ala tiket.com untuk cek lapangan kosong.</p>
+
+            <div class="form-group">
+              <label>1. Pilih Tanggal</label>
+              <div class="date-strip" style="margin-bottom:4px;">
+                ${D.dates
+                  .map(
+                    (d) => `
+                  <button type="button" class="date-pill ${d.id === state.selectedDateId ? "active" : ""}" data-tp-date="${d.id}">
+                    <small>${d.day}</small><strong>${d.label}</strong>
+                  </button>
+                `
+                  )
+                  .join("")}
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>2. Pilih Jam Mulai</label>
+              <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px;">
+                ${D.slotTemplates
+                  .map((tpl) => {
+                    const active = state.preferredSlotTime === tpl.time;
+                    return `
+                      <button type="button" class="btn btn-sm ${active ? "btn-primary" : "btn-outline"}" style="padding:6px 4px;font-size:11px;" data-tp-time="${tpl.time}">
+                        ${tpl.time.split(" - ")[0]}
+                      </button>
+                    `;
+                  })
+                  .join("")}
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>3. Durasi Main</label>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+                <button type="button" class="btn btn-sm ${state.preferredDuration === 1 ? "btn-primary" : "btn-outline"}" data-tp-dur="1">1 Jam</button>
+                <button type="button" class="btn btn-sm ${state.preferredDuration === 2 ? "btn-primary" : "btn-outline"}" data-tp-dur="2">2 Jam</button>
+              </div>
+            </div>
+
+            <div style="display:flex;gap:8px;margin-top:14px;">
+              <button type="button" class="btn btn-outline" style="flex:1;" id="btn-close-modal">Tutup</button>
+              <button type="button" class="btn btn-forest" style="flex:1.4;height:40px;" id="btn-apply-time-search">Cari Slot Tersedia →</button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+    if (state.modal.type === "notifications") {
+      return `
+        <div class="modal-backdrop" id="modal-close-bg">
+          <div class="modal-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+              <strong style="font-size:15px;">Notifikasi</strong>
+              <button type="button" class="sec-link" id="btn-mark-notif-read">Tandai dibaca</button>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:8px;max-height:300px;overflow-y:auto;">
+              ${state.notifications
+                .map(
+                  (n) => `
+                <div style="padding:10px;border-radius:10px;background:${n.unread ? "var(--accent-soft)" : "var(--surface-subtle)"};border:1px solid ${n.unread ? "var(--accent-border)" : "var(--border)"};">
+                  <div style="display:flex;justify-content:space-between;font-size:12px;font-weight:700;">
+                    <span>${n.title}</span><span style="font-size:10px;color:var(--ink-muted);">${n.time}</span>
+                  </div>
+                  <div style="font-size:11.5px;color:var(--ink-secondary);margin-top:2px;">${n.desc}</div>
+                </div>
+              `
+                )
+                .join("")}
+            </div>
+            <button type="button" class="btn btn-outline btn-block" style="margin-top:12px;" id="btn-close-modal">Tutup</button>
+          </div>
+        </div>
+      `;
+    }
+    if (state.modal.type === "vouchers") {
+      return `
+        <div class="modal-backdrop" id="modal-close-bg">
+          <div class="modal-card">
+            <strong style="font-size:15px;display:block;margin-bottom:8px;">Voucher Promo Pilihan</strong>
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              ${D.promos
+                .map((p) => {
+                  const claimed = state.claimedPromos.includes(p.id);
+                  const active = state.selectedPromoId === p.id;
+                  return `
+                    <div style="padding:10px;border-radius:12px;border:1.5px solid ${active ? "var(--accent)" : "var(--border)"};background:${active ? "var(--accent-soft)" : "var(--surface)"};">
+                      <div style="display:flex;justify-content:space-between;align-items:center;">
+                        <strong style="font-size:12.5px;">${p.title} (${p.highlight})</strong>
+                        <span class="badge b-ok">${p.tag}</span>
+                      </div>
+                      <div style="font-size:11px;color:var(--ink-muted);margin:3px 0 8px;">${p.subtitle}</div>
+                      <button type="button" class="btn btn-sm btn-block ${claimed ? "btn-primary" : "btn-outline"}" data-claim-use-promo="${p.id}">
+                        ${active ? "Sedang Dipakai ✓" : claimed ? "Pakai saat Checkout" : "Klaim & Pakai"}
+                      </button>
+                    </div>
+                  `;
+                })
+                .join("")}
+            </div>
+            <button type="button" class="btn btn-outline btn-block" style="margin-top:12px;" id="btn-close-modal">Tutup</button>
+          </div>
+        </div>
+      `;
+    }
     if (state.modal.type === "switch_venue") {
       const myVenues = getMerchantVenues();
       return `
@@ -1495,6 +2200,80 @@
     return "";
   }
 
+  function setupInteractiveWidgets() {
+    // Auto-advance Splash screen on first visit
+    if (splashTimer) {
+      clearTimeout(splashTimer);
+      splashTimer = null;
+    }
+    if (state.role === "customer" && state.customerStage === "splash") {
+      splashTimer = setTimeout(() => {
+        if (state.role === "customer" && state.customerStage === "splash") {
+          state.customerStage = "auth";
+          render();
+        }
+      }, 1700);
+    }
+
+    // Promo Pilihan Banner Auto-Slider + Scroll Sync
+    if (promoAutoTimer) {
+      clearInterval(promoAutoTimer);
+      promoAutoTimer = null;
+    }
+    const slider = document.getElementById("promo-slider-track");
+    if (slider) {
+      const updateDotsUi = (idx) => {
+        document.querySelectorAll(".promo-dot").forEach((d, i) => {
+          d.classList.toggle("active", i === idx);
+        });
+      };
+      slider.scrollLeft = state.promoSlideIndex * (slider.clientWidth * 0.8 + 10);
+      slider.onscroll = () => {
+        const cardW = slider.clientWidth * 0.8 + 10;
+        const idx = Math.min(D.promos.length - 1, Math.max(0, Math.round(slider.scrollLeft / cardW)));
+        if (idx !== state.promoSlideIndex) {
+          state.promoSlideIndex = idx;
+          updateDotsUi(idx);
+        }
+      };
+      promoAutoTimer = setInterval(() => {
+        if (!document.getElementById("promo-slider-track")) return;
+        state.promoSlideIndex = (state.promoSlideIndex + 1) % D.promos.length;
+        const cardW = slider.clientWidth * 0.8 + 10;
+        slider.scrollTo({ left: state.promoSlideIndex * cardW, behavior: "smooth" });
+        updateDotsUi(state.promoSlideIndex);
+      }, 3800);
+    }
+
+    // Draggable Interactive Map Viewport
+    const mapViewport = document.getElementById("maps-viewport");
+    const mapCanvas = document.getElementById("maps-canvas");
+    if (mapViewport && mapCanvas) {
+      let dragging = false;
+      let startX = 0;
+      let startY = 0;
+      let baseX = state.mapPanX;
+      let baseY = state.mapPanY;
+      mapViewport.onpointerdown = (e) => {
+        if (e.target.closest(".maps-pin")) return;
+        dragging = true;
+        startX = e.clientX;
+        startY = e.clientY;
+        baseX = state.mapPanX;
+        baseY = state.mapPanY;
+      };
+      mapViewport.onpointermove = (e) => {
+        if (!dragging) return;
+        state.mapPanX = Math.max(-90, Math.min(90, baseX + (e.clientX - startX)));
+        state.mapPanY = Math.max(-90, Math.min(90, baseY + (e.clientY - startY)));
+        mapCanvas.style.transform = `translate(${state.mapPanX}px, ${state.mapPanY}px) scale(${state.mapZoom})`;
+      };
+      window.onpointerup = () => {
+        dragging = false;
+      };
+    }
+  }
+
   function render() {
     const app = document.getElementById("app");
     let view = renderTopBar();
@@ -1504,6 +2283,7 @@
     view += renderModal();
     app.innerHTML = view;
     bindEvents();
+    setupInteractiveWidgets();
   }
 
   function bindEvents() {
@@ -1514,11 +2294,264 @@
       };
     });
 
+    // Splash & Auth events
+    const splashNext = document.getElementById("btn-splash-next");
+    if (splashNext) {
+      splashNext.onclick = () => {
+        state.customerStage = "auth";
+        render();
+      };
+    }
+
+    document.querySelectorAll("[data-auth-mode]").forEach((el) => {
+      el.onclick = () => {
+        state.authMode = el.dataset.authMode;
+        render();
+      };
+    });
+
+    const togglePassBtn = document.getElementById("btn-toggle-pass");
+    if (togglePassBtn) {
+      togglePassBtn.onclick = () => {
+        state.authShowPass = !state.authShowPass;
+        render();
+      };
+    }
+
+    const forgotPassBtn = document.getElementById("btn-forgot-pass");
+    if (forgotPassBtn) {
+      forgotPassBtn.onclick = () => showToast("Tautan reset password dikirim ke email Anda.");
+    }
+
+    const enterCustomerApp = (providerLabel) => {
+      const nIn = document.getElementById("auth-name");
+      const eIn = document.getElementById("auth-email");
+      if (nIn && nIn.value.trim()) state.userName = nIn.value.trim();
+      if (eIn && eIn.value.trim()) state.userEmail = eIn.value.trim();
+      state.customerStage = "app";
+      state.customerTab = "home";
+      state.customerSubpage = null;
+      showToast(providerLabel ? `Masuk dengan ${providerLabel} berhasil!` : `Selamat datang, ${state.userName}!`);
+      render();
+    };
+
+    const authSubmit = document.getElementById("btn-auth-submit");
+    if (authSubmit) authSubmit.onclick = () => enterCustomerApp(null);
+
+    const authGuest = document.getElementById("btn-auth-guest");
+    if (authGuest) authGuest.onclick = () => enterCustomerApp("Demo Akun");
+
+    document.querySelectorAll("[data-social-login]").forEach((el) => {
+      el.onclick = () => enterCustomerApp(el.dataset.socialLogin);
+    });
+
+    const replaySplash = document.getElementById("btn-replay-splash");
+    if (replaySplash) {
+      replaySplash.onclick = () => {
+        state.customerStage = "splash";
+        render();
+      };
+    }
+
+    const logoutAuth = document.getElementById("btn-logout-auth");
+    if (logoutAuth) {
+      logoutAuth.onclick = () => {
+        state.customerStage = "auth";
+        state.authMode = "signin";
+        render();
+      };
+    }
+
     // Customer events
     document.querySelectorAll("[data-ctab]").forEach((el) => {
       el.onclick = () => {
         state.customerTab = el.dataset.ctab;
         state.customerSubpage = null;
+        render();
+      };
+    });
+
+    document.querySelectorAll("[data-home-sport]").forEach((el) => {
+      el.onclick = () => {
+        state.selectedCategory = el.dataset.homeSport;
+        state.customerTab = "venues";
+        state.customerSubpage = null;
+        render();
+      };
+    });
+
+    const openMapsHome = document.getElementById("btn-open-maps-home");
+    if (openMapsHome) {
+      openMapsHome.onclick = () => {
+        state.customerSubpage = "maps";
+        render();
+      };
+    }
+
+    const openMapsVenues = document.getElementById("btn-open-maps-venues");
+    if (openMapsVenues) {
+      openMapsVenues.onclick = () => {
+        state.customerSubpage = "maps";
+        render();
+      };
+    }
+
+    document.querySelectorAll("[data-map-pin]").forEach((el) => {
+      el.onclick = (e) => {
+        e.stopPropagation();
+        state.mapSelectedVenueId = el.dataset.mapPin;
+        render();
+      };
+    });
+
+    const zIn = document.getElementById("btn-map-zoom-in");
+    if (zIn) zIn.onclick = () => { state.mapZoom = Math.min(1.6, +(state.mapZoom + 0.15).toFixed(2)); render(); };
+    const zOut = document.getElementById("btn-map-zoom-out");
+    if (zOut) zOut.onclick = () => { state.mapZoom = Math.max(0.85, +(state.mapZoom - 0.15).toFixed(2)); render(); };
+    const zReset = document.getElementById("btn-map-reset");
+    if (zReset) zReset.onclick = () => { state.mapZoom = 1.0; state.mapPanX = 0; state.mapPanY = 0; render(); };
+
+    const sortSel = document.getElementById("select-venue-sort");
+    if (sortSel) {
+      sortSel.onchange = (e) => {
+        state.venueSort = e.target.value;
+        render();
+      };
+    }
+
+    const resetFilterBtn = document.getElementById("btn-reset-filter");
+    if (resetFilterBtn) {
+      resetFilterBtn.onclick = () => {
+        state.selectedCategory = "ALL";
+        state.selectedCity = "Semua Kota";
+        state.searchQuery = "";
+        render();
+      };
+    }
+
+    document.querySelectorAll("[data-toggle-pin]").forEach((el) => {
+      el.onclick = (e) => {
+        e.stopPropagation();
+        const vid = el.dataset.togglePin;
+        const idx = state.pinnedVenueIds.indexOf(vid);
+        if (idx >= 0) {
+          state.pinnedVenueIds.splice(idx, 1);
+          showToast("Dihapus dari Play Pins.");
+        } else {
+          state.pinnedVenueIds.push(vid);
+          showToast("Disimpan ke Play Pins!");
+        }
+        render();
+      };
+    });
+
+    document.querySelectorAll("[data-claim-promo]").forEach((el) => {
+      el.onclick = (e) => {
+        e.stopPropagation();
+        const pid = el.dataset.claimPromo;
+        if (!state.claimedPromos.includes(pid)) {
+          state.claimedPromos.push(pid);
+          state.selectedPromoId = pid;
+          showToast("Promo diklaim! Otomatis memotong biaya di Checkout.");
+        } else {
+          state.selectedPromoId = pid;
+          showToast("Promo sudah aktif untuk transaksi berikutnya.");
+        }
+        render();
+      };
+    });
+
+    document.querySelectorAll("[data-promo-card]").forEach((el) => {
+      el.onclick = () => {
+        const p = D.promos.find((x) => x.id === el.dataset.promoCard);
+        if (!p) return;
+        if (!state.claimedPromos.includes(p.id)) state.claimedPromos.push(p.id);
+        state.selectedPromoId = p.id;
+        state.selectedVenueId = p.venueId || "v1";
+        state.customerSubpage = "detail";
+        showToast(`Promo ${p.title} dipilih!`);
+        render();
+      };
+    });
+
+    document.querySelectorAll("[data-slide-idx]").forEach((el) => {
+      el.onclick = () => {
+        const idx = Number(el.dataset.slideIdx);
+        state.promoSlideIndex = idx;
+        const slider = document.getElementById("promo-slider-track");
+        if (slider) {
+          const cardW = slider.clientWidth * 0.8 + 10;
+          slider.scrollTo({ left: idx * cardW, behavior: "smooth" });
+        }
+        document.querySelectorAll(".promo-dot").forEach((d, i) => d.classList.toggle("active", i === idx));
+      };
+    });
+
+    const openTimeModal = () => {
+      state.modal = { type: "time_picker" };
+      render();
+    };
+    const timeBarBtn = document.getElementById("btn-booking-time-bar");
+    if (timeBarBtn) timeBarBtn.onclick = openTimeModal;
+    const filterTimeBtn = document.getElementById("btn-open-time-modal");
+    if (filterTimeBtn) filterTimeBtn.onclick = openTimeModal;
+
+    document.querySelectorAll("[data-tp-date]").forEach((el) => {
+      el.onclick = () => { state.selectedDateId = el.dataset.tpDate; render(); };
+    });
+    document.querySelectorAll("[data-tp-time]").forEach((el) => {
+      el.onclick = () => { state.preferredSlotTime = el.dataset.tpTime; render(); };
+    });
+    document.querySelectorAll("[data-tp-dur]").forEach((el) => {
+      el.onclick = () => { state.preferredDuration = Number(el.dataset.tpDur); render(); };
+    });
+    const applyTimeBtn = document.getElementById("btn-apply-time-search");
+    if (applyTimeBtn) {
+      applyTimeBtn.onclick = () => {
+        state.modal = null;
+        state.customerTab = "venues";
+        state.customerSubpage = null;
+        showToast(`Menampilkan lapangan kosong untuk ${formatTimeRangeLabel()}.`);
+        render();
+      };
+    }
+
+    const notifBtn = document.getElementById("btn-open-notif");
+    if (notifBtn) {
+      notifBtn.onclick = () => {
+        state.modal = { type: "notifications" };
+        render();
+      };
+    }
+    const markNotifRead = document.getElementById("btn-mark-notif-read");
+    if (markNotifRead) {
+      markNotifRead.onclick = () => {
+        state.notifications.forEach((n) => (n.unread = false));
+        render();
+      };
+    }
+
+    const vouchersBtn = document.getElementById("btn-open-vouchers");
+    if (vouchersBtn) {
+      vouchersBtn.onclick = () => {
+        state.modal = { type: "vouchers" };
+        render();
+      };
+    }
+    document.querySelectorAll("[data-claim-use-promo]").forEach((el) => {
+      el.onclick = () => {
+        const pid = el.dataset.claimUsePromo;
+        if (!state.claimedPromos.includes(pid)) state.claimedPromos.push(pid);
+        state.selectedPromoId = pid;
+        state.modal = null;
+        showToast("Voucher promo aktif untuk checkout!");
+        render();
+      };
+    });
+
+    document.querySelectorAll("[data-tfilter]").forEach((el) => {
+      el.onclick = () => {
+        state.ticketFilter = el.dataset.tfilter;
         render();
       };
     });
@@ -1650,6 +2683,8 @@
         const dObj = D.dates.find((d) => d.id === state.selectedDateId);
         const price = state.selectedSlots.reduce((a, b) => a + b.price, 0);
         const slotNames = state.selectedSlots.map((s) => s.time);
+        const rawDiscount = getActivePromoDiscount();
+        const discount = Math.min(price, rawDiscount);
 
         slotNames.forEach((s) => {
           state.slotState[slotKey(court.id, state.selectedDateId, s)] = {
@@ -1669,7 +2704,9 @@
           slots: slotNames,
           price,
           fee: D.convenienceFee,
-          total: price + D.convenienceFee,
+          discount,
+          promoCode: discount > 0 ? state.selectedPromoId : null,
+          total: Math.max(0, price + D.convenienceFee - discount),
           method: state.paymentMethod,
           status: "PENDING_PAYMENT",
           hoursUntilMatch: 30,
@@ -1896,10 +2933,10 @@
         const sport = document.getElementById("new-venue-sport").value;
         const img =
           sport === "PADEL"
-            ? "assets/images/venue-padel.png"
+            ? "assets/images/venue-court-indoor.jpg"
             : sport === "FUTSAL"
-            ? "assets/images/venue-futsal.png"
-            : "assets/images/venue-minisoccer.png";
+            ? "assets/images/venue-futsal-real.jpg"
+            : "assets/images/venue-turf-day.jpg";
         const newId = "v" + Date.now();
         state.venues.push({
           id: newId,
@@ -1908,9 +2945,12 @@
           sports: [sport],
           city,
           address: `Lokasi Cabang Baru, ${city}`,
+          shortAddress: `Cabang Baru, ${city}`,
           distance: "2.0 km",
           rating: "5.0",
           reviews: 1,
+          mapX: 48,
+          mapY: 50,
           image: img,
           facilities: ["Parkir Luas", "Toilet", "Mushola"],
           courts: [

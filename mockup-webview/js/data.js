@@ -3,8 +3,8 @@ window.MOCK_DATA = {
   categories: [
     { id: "ALL", label: "Semua", icon: "assets/icons/all-sports.svg" },
     { id: "PADEL", label: "Padel", icon: "assets/icons/padel.svg" },
-    { id: "FUTSAL", label: "Futsal", icon: "assets/icons/futsal.svg" },
-    { id: "MINI_SOCCER", label: "Mini Soccer", icon: "assets/icons/minisoccer.svg" }
+    { id: "MINI_SOCCER", label: "Mini Soccer", icon: "assets/icons/minisoccer.svg" },
+    { id: "FUTSAL", label: "Futsal", icon: "assets/icons/futsal.svg" }
   ],
   sportLabels: {
     PADEL: "Padel",
@@ -17,6 +17,47 @@ window.MOCK_DATA = {
     { id: "2026-12-06", day: "Min", label: "6 Des" },
     { id: "2026-12-07", day: "Sen", label: "7 Des" }
   ],
+  promos: [
+    {
+      id: "WELCOME50",
+      badge: "Limited time!",
+      title: "WELCOME OFFER",
+      highlight: "HEMAT Rp50RB",
+      tag: "TERSEDIA",
+      subtitle: "Untuk 3 Booking Pertama",
+      discount: 50000,
+      theme: "green",
+      venueId: "v1"
+    },
+    {
+      id: "MALAM25",
+      badge: "Limited",
+      title: "DISKON MALAM",
+      highlight: "HEMAT Rp35RB",
+      tag: "JAM 19–22",
+      subtitle: "Berlaku Semua Lapangan",
+      discount: 35000,
+      theme: "dark",
+      venueId: "v3"
+    },
+    {
+      id: "PADELWEEKEND",
+      badge: "Weekend",
+      title: "PADEL MORNING",
+      highlight: "POTONGAN Rp25RB",
+      tag: "KHUSUS PADEL",
+      subtitle: "Main Pagi 08:00 - 10:00 WIB",
+      discount: 25000,
+      theme: "emerald",
+      venueId: "v2"
+    }
+  ],
+  notifications: [
+    { id: "n1", title: "Tiket Terkonfirmasi", desc: "Pancoran Sport Center • Min, 6 Des 19:00 WIB siap dipakai.", time: "Baru saja", unread: true },
+    { id: "n2", title: "Promo Welcome Offer", desc: "Klaim potongan Rp50.000 untuk booking lapangan pertamamu!", time: "2 jam lalu", unread: true },
+    { id: "n3", title: "Refund Selesai", desc: "Dana Rp125.000 telah masuk ke Saldo JagaSport.", time: "Kemarin", unread: false }
+  ],
+  defaultPinnedIds: ["v1", "v3", "v2", "v4"],
   venues: [
     {
       id: "v1",
@@ -25,10 +66,13 @@ window.MOCK_DATA = {
       sports: ["PADEL", "FUTSAL"],
       city: "Jakarta Selatan",
       address: "Jl. Kemang Timur No. 28, Jakarta Selatan",
+      shortAddress: "Kemang Timur, Jaksel",
       distance: "1.8 km",
       rating: "4.9",
       reviews: 184,
-      image: "assets/images/venue-padel.png",
+      mapX: 34,
+      mapY: 44,
+      image: "assets/images/venue-turf-day.jpg",
       facilities: ["Kaca Panoramic", "Lantai Vinyl Pro", "Parkir Luas", "Shower Hangat", "Sewa Raket & Bola"],
       courts: [
         { id: "c1", sport: "PADEL", name: "Court 1 (Indoor AC)", surface: "WPT Blue Turf", basePrice: 150000 },
@@ -44,10 +88,13 @@ window.MOCK_DATA = {
       sports: ["PADEL", "MINI_SOCCER"],
       city: "Tangerang",
       address: "Jl. BSD Boulevard Barat, Tangerang",
+      shortAddress: "BSD Boulevard, Tangerang",
       distance: "6.5 km",
       rating: "4.8",
       reviews: 142,
-      image: "assets/images/venue-minisoccer.png",
+      mapX: 19,
+      mapY: 66,
+      image: "assets/images/venue-futsal-real.jpg",
       facilities: ["Rumput FIFA", "Canopy Outdoor", "Lampu LED Stadion", "Cafe", "Parkir Mobil"],
       courts: [
         { id: "c5", sport: "PADEL", name: "Court A (Outdoor Canopy)", surface: "WPT Blue Turf", basePrice: 160000 },
@@ -61,10 +108,13 @@ window.MOCK_DATA = {
       sports: ["MINI_SOCCER", "FUTSAL"],
       city: "Jakarta Selatan",
       address: "Jl. Raya Pasar Minggu, Pancoran, Jakarta Selatan",
+      shortAddress: "Pasar Minggu, Jaksel",
       distance: "2.4 km",
       rating: "4.9",
       reviews: 312,
-      image: "assets/images/venue-futsal.png",
+      mapX: 62,
+      mapY: 36,
+      image: "assets/images/venue-turf-night.jpg",
       facilities: ["Rumput Standar FIFA", "Lampu Stadion", "Tribun", "Ruang Ganti", "Rompi & Bola"],
       courts: [
         { id: "c7", sport: "MINI_SOCCER", name: "Lapangan A (7v7 FIFA)", surface: "Artificial Turf FIFA", basePrice: 450000 },
@@ -75,16 +125,20 @@ window.MOCK_DATA = {
       id: "v4",
       merchantId: "m2",
       name: "Tarantula Soccer Field",
-      sports: ["MINI_SOCCER"],
+      sports: ["MINI_SOCCER", "PADEL"],
       city: "Bandung",
       address: "Jl. Soekarno Hatta No. 412, Bandung",
+      shortAddress: "Soekarno Hatta, Bandung",
       distance: "1.2 km",
       rating: "4.8",
       reviews: 97,
-      image: "assets/images/venue-minisoccer.png",
+      mapX: 78,
+      mapY: 64,
+      image: "assets/images/venue-court-indoor.jpg",
       facilities: ["Rumput Sintetis", "Lampu LED Malam", "Shower", "Mushola"],
       courts: [
-        { id: "c9", sport: "MINI_SOCCER", name: "Main Pitch 7v7", surface: "Artificial Grass", basePrice: 380000 }
+        { id: "c9", sport: "MINI_SOCCER", name: "Main Pitch 7v7", surface: "Artificial Grass", basePrice: 380000 },
+        { id: "c10", sport: "PADEL", name: "Indoor Teal Court", surface: "Panoramic Pro", basePrice: 155000 }
       ]
     }
   ],
