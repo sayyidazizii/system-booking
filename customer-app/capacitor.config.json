@@ -1,0 +1,15 @@
+{
+  "appId": "com.jagasport.customer",
+  "appName": "JagaSport",
+  "webDir": "www",
+  "backgroundColor": "#ffffff",
+  "android": {
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 800,
+      "backgroundColor": "#ffffff"
+    }
+  }
+}

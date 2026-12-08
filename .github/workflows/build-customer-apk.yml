@@ -1,0 +1,51 @@
+name: Build APK Customer
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "customer.html"
+      - "mockup-webview/**"
+      - "customer-app/**"
+      - ".github/workflows/build-customer-apk.yml"
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: customer-app
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: customer-app/package-lock.json
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - uses: android-actions/setup-android@v3
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Sync web assets ke Android
+        run: npm run sync
+
+      - name: Build debug APK
+        working-directory: customer-app/android
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: jagasport-customer-debug-apk
+          path: customer-app/android/app/build/outputs/apk/debug/app-debug.apk
